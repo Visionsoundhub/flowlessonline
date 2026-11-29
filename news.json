@@ -1,6 +1,109 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "posts": [
+    {
+      "id": "2026-11-29-george-harrison-25-chronia",
+      "date": "2026-11-29",
+      "author": "Θοδωρής Παρασχάκης Νταμάς",
+      "region": "intl",
+      "title": "Σαν σήμερα: 25 χρόνια χωρίς τον George Harrison",
+      "summary": "Στις 29 Νοεμβρίου 2001 πέθανε στο Λος Άντζελες ο George Harrison, ο κιθαρίστας των Beatles, σε ηλικία 58 ετών.",
+      "body": [
+        "Σαν σήμερα, στις 29 Νοεμβρίου 2001, πέθανε στο Λος Άντζελες ο George Harrison σε ηλικία 58 ετών, ύστερα από μάχη με τον καρκίνο. Ήταν ο νεότερος από τους τέσσερις Beatles και ο κιθαρίστας της μπάντας. Στο Abbey Road έγραψε δύο από τα πιο γνωστά κομμάτια του δίσκου, το Something και το Here Comes the Sun.",
+        "Μετά τη διάλυση των Beatles κυκλοφόρησε το 1970 το τριπλό All Things Must Pass, με το My Sweet Lord να φτάνει στο Νο1 σε Βρετανία και ΗΠΑ. Το 1971 οργάνωσε το Concert for Bangladesh, μία από τις πρώτες μεγάλες φιλανθρωπικές συναυλίες του rock, και στα τέλη της δεκαετίας του '80 έφτιαξε τους Traveling Wilburys με τους Bob Dylan, Roy Orbison, Tom Petty και Jeff Lynne. Το τελευταίο του άλμπουμ, Brainwashed, το ολοκλήρωσαν ο γιος του Dhani και ο Jeff Lynne και κυκλοφόρησε το 2002."
+      ],
+      "tags": [
+        "Εξωτερικό",
+        "Σαν σήμερα",
+        "George Harrison",
+        "The Beatles"
+      ],
+      "image": "assets/news/2026-11-29-george-harrison-25-chronia.jpg",
+      "sources": [
+        {
+          "name": "History.com",
+          "url": "https://history.com/this-day-in-history/george-harrison-beatles-guitarist-dies"
+        },
+        {
+          "name": "Wikipedia: All Things Must Pass",
+          "url": "https://en.wikipedia.org/wiki/All_Things_Must_Pass"
+        }
+      ],
+      "slug": "2026-11-29-san-simera-25-chronia-choris-ton-george-harrison"
+    },
+    {
+      "id": "2026-11-29-ellada-kyklofories-sk",
+      "date": "2026-11-29",
+      "author": "Θοδωρής Παρασχάκης Νταμάς",
+      "region": "gr",
+      "title": "Τι κυκλοφόρησε το ΣΚ: το «Η Κυρία Θέλει» της Aeon, το πρώτο άλμπουμ του ZIPER και δύο νέα singles",
+      "summary": "Η Aeon έβγαλε άλμπουμ 14 κομματιών από την Stay Independent, ο ZIPER το ντεμπούτο του «ANAGENNISI», ενώ ATC Coco & ATC Nico και N.O.E. & Gio Melody έβγαλαν νέα singles.",
+      "body": [
+        "Η Aeon κυκλοφόρησε το Σάββατο το άλμπουμ «Η Κυρία Θέλει» από την Stay Independent. Έχει 14 κομμάτια και συμμετοχές από Θανάσιμο, Mi55t, Hatemost, Άγνωστο Χειμώνα, Κάλλια Σπυριδάκη, Tsolimon, Santino, Dj Silkroad και Léf Kay. Τη μίξη έκανε ο Θανάσιμος στο Hotbox Studio. Λίγες μέρες νωρίτερα, στις 25 Νοεμβρίου, ο ZIPER έβγαλε τον πρώτο του δίσκο, «ANAGENNISI», με ηχογράφηση, μίξη και master από τον ΝΤΣ και beats από ΝΤΣ, CHOW και DIOS LOS.",
+        "Στα singles, οι ATC Coco και ATC Nico κυκλοφόρησαν το «Cucaracha» σε παραγωγή του Seaside, με μίξη και mastering από τον Joey Evans, στο κανάλι του ATC Family στο YouTube. Οι N.O.E. και Gio Melody έβγαλαν το «ALI», με τον Gio Melody στην παραγωγή, διαθέσιμο στο Spotify."
+      ],
+      "tags": [
+        "Ελλάδα",
+        "Κυκλοφορίες",
+        "Hip Hop",
+        "Aeon",
+        "ZIPER"
+      ],
+      "image": "assets/news/2026-11-29-ellada-kyklofories-sk.jpg",
+      "sources": [
+        {
+          "name": "Rapnroll.gr: Aeon «Η Κυρία Θέλει»",
+          "url": "https://www.rapnroll.gr/i_aeon_kykloforise_neo_album_me_titlo_i_kyria_thelei/"
+        },
+        {
+          "name": "Rapnroll.gr: ZIPER «ANAGENNISI»",
+          "url": "https://www.rapnroll.gr/o_ziper_kikloforhse_ton_proto_tou_disko_me_titlo_anagennisi/"
+        },
+        {
+          "name": "Rapnroll.gr: ATC Coco & ATC Nico «Cucaracha»",
+          "url": "https://www.rapnroll.gr/atc_coco_kai_atc_nico_kykloforisan_neo_single_me_titlo_cucaracha/"
+        },
+        {
+          "name": "Rapnroll.gr: N.O.E. & Gio Melody «ALI»",
+          "url": "https://www.rapnroll.gr/noe_kai_gio_melody_kykloforisan_neo_single_me_titlo_ali/"
+        }
+      ],
+      "slug": "2026-11-29-ti-kykloforise-to-sk-to-i-kyria-thelei-tis-aeon-to-proto-alm"
+    },
+    {
+      "id": "2026-11-29-rolling-stones-loose-lips",
+      "date": "2026-11-29",
+      "author": "Θοδωρής Παρασχάκης Νταμάς",
+      "region": "intl",
+      "title": "Τι κυκλοφόρησε την Παρασκευή: οι Rolling Stones με πέντε νέα κομμάτια στο Foreign Tongues, Loose Lips",
+      "summary": "Η deluxe έκδοση του Foreign Tongues βγήκε στις 27 Νοεμβρίου με πέντε ανέκδοτες ηχογραφήσεις, ανάμεσά τους ένα ντουέτο Jagger και Richards με τον Charlie Watts στα ντραμς.",
+      "body": [
+        "Οι Rolling Stones κυκλοφόρησαν την Παρασκευή 27 Νοεμβρίου το Foreign Tongues, Loose Lips από την Polydor/Universal. Είναι η deluxe έκδοση του Foreign Tongues, του άλμπουμ 14 κομματιών που βγήκε στις 10 Ιουλίου και έφτασε στο Νο1 σε 14 χώρες. Προστίθενται πέντε ηχογραφήσεις από τις ίδιες sessions: Where There's A Will, Who You Callin' Crazy με τον σαξοφωνίστα Courtney Pine, Human Tide, Bad Luck Hideaway, όπου Mick Jagger και Keith Richards τραγουδούν μαζί με τον Charlie Watts στα ντραμς, και She Still Comes Around. Βγαίνει σε κόκκινο βινύλιο, σε διπλό CD και στις ψηφιακές πλατφόρμες.",
+        "Την ίδια μέρα, που ήταν και Black Friday, κυκλοφόρησαν επίσης το 3121 Las Vegas Live του Prince με 21 κομμάτια, το Copenhagen Live 1969 του Miles Davis από την Columbia, το Anemoia των Northlane, το What Are The Odds (The Afterparty) της Jorja Smith και η πλήρης συλλογή Crock of Hits των The Darkness από την Atlantic."
+      ],
+      "tags": [
+        "Εξωτερικό",
+        "Κυκλοφορίες",
+        "Rolling Stones",
+        "Rock"
+      ],
+      "image": "assets/news/2026-11-29-rolling-stones-loose-lips.jpg",
+      "sources": [
+        {
+          "name": "Blabbermouth",
+          "url": "https://blabbermouth.net/news/the-rolling-stones-announce-foreign-tongues-loose-lips-deluxe-edition-of-foreign-tongues"
+        },
+        {
+          "name": "Radaar: New Music Friday 27/11/2026",
+          "url": "https://www.radaar.app/new-releases/2026-11-27"
+        },
+        {
+          "name": "2 Loud 2 Old Music",
+          "url": "https://2loud2oldmusic.com/2026/11/27/friday-new-releases-november-27-2026/"
+        }
+      ],
+      "slug": "2026-11-29-ti-kykloforise-tin-paraskeyi-oi-rolling-stones-me-pente-nea-"
+    },
     {
       "id": "2026-11-27-lex-drakos-no1-87658-streams",
       "date": "2026-11-27",
@@ -2050,128 +2153,6 @@
         }
       ],
       "slug": "2026-10-05-o-diff-mpike-me-4-kommatia-sto-top-15-toy-daily-chart-spotif"
-    },
-    {
-      "id": "2026-10-05-intl-olivia-dean-2-sto-top10-hot100",
-      "date": "2026-10-05",
-      "author": "Flowless Music",
-      "region": "intl",
-      "title": "Η Olivia Dean έχει δύο κομμάτια στο top 10 του Billboard Hot 100 της 3ης Οκτωβρίου, στο Νο7 και στο Νο8, με το Choosin' Texas να παραμένει στο Νο1",
-      "summary": "Στο Hot 100 της 3ης Οκτωβρίου η Olivia Dean κρατά δύο θέσεις στο top 10, ενώ το Νο1 μένει στην Ella Langley.",
-      "body": [
-        "Στο Billboard Hot 100 της εβδομάδας της 3ης Οκτωβρίου, η Olivia Dean έχει δύο κομμάτια στο top 10: το So Easy (To Fall In Love) στο Νο7 και το Man I Need στο Νο8. Το Νο1 κρατά για 24η εβδομάδα το Choosin' Texas της Ella Langley, με τη Stella Lefty και το Boston στο Νο2.",
-        "Το υπόλοιπο top 10 έχει τον Morgan Wallen στο Νο3 με το Been By Now και στο Νο9 με το Last Thing You Need, που αναφέρεται ως νέα είσοδος από το soundtrack του GTA6. Η Ariana Grande είναι στο Νο4 με το hate that i made you love me, οι Tame Impala με την JENNIE στο Νο5 με το Dracula, ενώ η Karol G με τους Judeline και rusowsky είναι στο Νο6 με το BbY WOW. Η Ella Langley έχει και δεύτερο κομμάτι, το Be Her, στο Νο10.",
-        "Εκτός top 10, το Duvet των boa μπήκε στο Νο93 μετά από νέο κύμα στο TikTok, το September των Earth, Wind & Fire επέστρεψε στο Νο45 με εποχική άνοδο και το Think As You Drunk του Riley Green ανέβηκε στο Νο31. Τα στοιχεία προέρχονται από ανάλυση του chart και όχι από τον επίσημο πίνακα της Billboard.",
-        "Για ένα label σαν το δικό μας, το ενδιαφέρον είναι ότι δύο κομμάτια της ίδιας καλλιτέχνιδας στο top 10 σημαίνουν ότι το κοινό δεν ακούει ένα hit, αλλά έναν καλλιτέχνη. Αυτό είναι το ίδιο που βλέπουμε στην Ελλάδα με τον Light και τον DIFF, όπου πολλά κομμάτια του ίδιου ονόματος μοιράζονται το chart. Ο Vybezmadethis aka Black Vybez το διαβάζει ως απόδειξη ότι η ταυτότητα ενός καλλιτέχνη μετράει περισσότερο από κάθε μεμονωμένο single.",
-        "Την επόμενη εβδομάδα θα φανεί αν το Last Thing You Need του Morgan Wallen θα κρατήσει θέση στο top 10 μετά την πρώτη του εβδομάδα και αν το Dracula, που οδηγεί στο ραδιόφωνο, θα περάσει τα κομμάτια του streaming."
-      ],
-      "tags": [
-        "Billboard",
-        "Hot 100",
-        "Διεθνής σκηνή"
-      ],
-      "image": "",
-      "streaming": [],
-      "sources": [
-        {
-          "name": "Billboard Hot 100 Top 10 Countdown, 3 Οκτωβρίου 2026",
-          "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-october-3-2026/"
-        },
-        {
-          "name": "Spectrum Pulse, Billboard Breakdown",
-          "url": "https://www.spectrum-pulse.ca/blog/billboard-breakdown-hot-100-october-3-2026"
-        }
-      ],
-      "slug": "2026-10-05-i-olivia-dean-echei-dyo-kommatia-sto-top-10-toy-billboard-ho"
-    },
-    {
-      "id": "2026-10-05-se-alla-nea",
-      "date": "2026-10-05",
-      "author": "Flowless Music",
-      "region": "gr",
-      "title": "Σε άλλα νέα: «6 Ευκαιρίες» του Trouf με 13 κομμάτια, «Disc 1» του Hawk με 4, ο ΣΑΝΤΑΜ στο Universe στις 24/10, το THHF στις 19/12",
-      "summary": "Πέντε σύντομα νέα από την ελληνική hip hop σκηνή.",
-      "body": [
-        "Ο Trouf κυκλοφόρησε το άλμπουμ «6 Ευκαιρίες» με 13 κομμάτια. Την παραγωγή υπογράφουν οι Mateos Nps, Trouf, Drxma, ONYX, Ilir808 και Issam Beats, ενώ συμμετέχουν οι Hawk (Above The Hood), FANN, Bloody Hawk, Mente Fuerte, Tsaki και Emeis Fam.",
-        "Ο Hawk (Above The Hood) κυκλοφόρησε το EP «Disc 1» με 4 κομμάτια, παραγωγή των Steezynicco, Skive και Baghdad. Η μοναδική συμμετοχή είναι της Ελένης Φουρέιρα.",
-        "Ο ΣΑΝΤΑΜ θα εμφανιστεί ζωντανά στην Αθήνα το Σάββατο 24 Οκτωβρίου στο Universe. Τα εισιτήρια κοστίζουν 18€ στην περιορισμένη προπώληση και 20€ στην προπώληση και το ταμείο.",
-        "Το Thessaloniki Hip Hop Festival επιστρέφει για μία νύχτα το Σάββατο 19 Δεκεμβρίου 2026 στη Θεσσαλονίκη, δέκα χρόνια μετά την τελευταία του διοργάνωση.",
-        "Ο Νι Ταφ Μι παρουσιάζει με τη Συμφωνική Ορχήστρα Δήμου Αθηναίων το «Ο Νι Ταφ Μι και οι 40 συνθέτες» την Πέμπτη 29 και την Παρασκευή 30 Οκτωβρίου στο Ολύμπια, Δημοτικό Μουσικό Θέατρο Μαρία Κάλλας."
-      ],
-      "tags": [
-        "Ελλάδα",
-        "Hip Hop",
-        "Live"
-      ],
-      "image": "assets/news/2026-10-05-se-alla-nea.jpg",
-      "streaming": [],
-      "sources": [
-        {
-          "name": "Rapnroll.gr, Trouf",
-          "url": "https://www.rapnroll.gr/kykloforise_to_neo_album_tou_trouf_me_titlo_6_eukairies/"
-        },
-        {
-          "name": "Rapnroll.gr, Hawk",
-          "url": "https://www.rapnroll.gr/o_hawk_kykloforise_neo_ep_me_titlo_disc_1/"
-        },
-        {
-          "name": "Rapnroll.gr, ΣΑΝΤΑΜ",
-          "url": "https://www.rapnroll.gr/o_sadam_zwntana_stin_athina_24_10/"
-        },
-        {
-          "name": "Rapnroll.gr, THHF",
-          "url": "https://www.rapnroll.gr/to_thhf_epistrefei_stin_thessaloniki_19_12/"
-        },
-        {
-          "name": "Rapnroll.gr, Νι Ταφ Μι",
-          "url": "https://www.rapnroll.gr/o_ni_taf_mi_kai_i_symfwniki_orxistra_dimou_athinaiwn_se_mia_monadiki_sympraksi/"
-        }
-      ],
-      "slug": "2026-10-05-se-alla-nea-6-eykairies-toy-trouf-me-13-kommatia-disc-1-toy-"
-    },
-    {
-      "id": "2026-10-03-gr-trouf-6-efkairies",
-      "date": "2026-10-03",
-      "author": "Θοδωρής Παρασχάκης Νταμάς",
-      "region": "gr",
-      "title": "Ανερχόμενος της βδομάδας: ο Trouf από την Ξάνθη βγάζει το «6 Ευκαιρίες» με τον Bloody Hawk και την Ελένη Τσαλιγοπούλου",
-      "summary": "Ο ράπερ από την Ξάνθη κυκλοφόρησε την Παρασκευή το νέο του άλμπουμ με 13 κομμάτια μέσω Minos EMI και βρέθηκε στο εξώφυλλο της playlist Hot Greek Rap του Spotify.",
-      "body": [
-        "Ο Trouf είναι από την Ξάνθη και γράφει ραπ από τα 13 του. Η πρώτη του δημόσια εμφάνιση ήταν το 2014 με το «Κλασσική αξία» μαζί με τον Bloody Hawk, με τον οποίο έφτιαξαν αργότερα και την ομάδα Fuked Up. Έχει βγάλει τα άλμπουμ «Κίνητρα» (2019), «Stay Trouf» (2020), «My life vol1» (2022) και «Κίνητρα 2» (2024), ενώ το «Δαίμονες» από το 2022 έχει περάσει τα 2,3 εκατομμύρια streams στο Spotify.",
-        "Το νέο του άλμπουμ «6 Ευκαιρίες» κυκλοφόρησε στις 2 Οκτωβρίου από τη Minos EMI και έχει 13 κομμάτια. Τις παραγωγές υπογράφουν οι Mateos Nps, Drxma, ONYX, Ilir808, Issam Beats και ο ίδιος, ενώ συμμετέχουν οι Bloody Hawk, Hawk, FANN, Mente Fuerte, Tsaki και Emeis Fam. Το κομμάτι που ξεχωρίζει είναι το «Πάρε με στ' όνειρο» με την Ελένη Τσαλιγοπούλου, που πατάει πάνω σε τραγούδι του 1999 σε μουσική του Γιώργου Ανδρέα. Το άλμπουμ μπήκε στο εξώφυλλο της playlist Hot Greek Rap και θα παρουσιαστεί ζωντανά στο Gagarin 205 στις 14 Νοεμβρίου."
-      ],
-      "tags": [
-        "Ελλάδα",
-        "Ανερχόμενος",
-        "Trouf",
-        "Hip Hop"
-      ],
-      "image": "assets/news/2026-10-03-gr-trouf-6-efkairies.jpg",
-      "streaming": [
-        {
-          "name": "Spotify",
-          "url": "https://open.spotify.com/album/1FP1b4TXGHa7MbpTPCGhB9"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Rapnroll.gr",
-          "url": "https://www.rapnroll.gr/kykloforise_to_neo_album_tou_trouf_me_titlo_6_eukairies/"
-        },
-        {
-          "name": "MAD",
-          "url": "https://www.mad.gr/music/music-news-music/o-trouf-paroysiazei-to-neo-album-6-eykairies-i-anapantechi-synergasia-me-ton-bloody-hawk-kai-tin-eleni-tsaligopoyloy/"
-        },
-        {
-          "name": "Offlinepost",
-          "url": "https://www.offlinepost.gr/2025/02/08/trouf-rap-apo-ti-thraki/"
-        },
-        {
-          "name": "Rapnroll.gr",
-          "url": "https://www.rapnroll.gr/trouf_parousiasi_diskou_6_eukairies_zwntana_stin_athina_14_11/"
-        }
-      ],
-      "slug": "2026-10-03-anerchomenos-tis-vdomadas-o-trouf-apo-tin-xanthi-vgazei-to-6"
     }
   ]
 }
