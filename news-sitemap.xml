@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-11-30-to-drakos-toy-lex-xanapire-to-no1-sto-daily-chart-spotify-el</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Το DRAKOS του ΛΕΞ ξαναπήρε το Νο1 στο daily chart Spotify Ελλάδας με 73.621 streams, μετά το ντεμπούτο του Connect στην κορυφή</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-11-30-to-grand-theft-auto-vi-the-album-egine-to-proto-soundtrack-p</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Το Grand Theft Auto VI: The Album έγινε το πρώτο soundtrack παιχνιδιού στο Νο1 του Billboard 200, με 165.000 μονάδες</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-11-30-se-alla-nea-o-bloody-hawk-sto-oaka-stis-19-ioynioy-o-kool-g-</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Σε άλλα νέα: ο Bloody Hawk στο ΟΑΚΑ στις 19 Ιουνίου, ο Kool G Rap στο Arch Club στις 21 Μαρτίου και το BABALU +6 θέσεις</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-11-29-san-simera-25-chronia-choris-ton-george-harrison</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
@@ -22,30 +46,6 @@
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
       <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Τι κυκλοφόρησε την Παρασκευή: οι Rolling Stones με πέντε νέα κομμάτια στο Foreign Tongues, Loose Lips</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-11-27-to-drakos-toy-lex-xanapire-to-no1-sto-daily-chart-spotify-el</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Το DRAKOS του ΛΕΞ ξαναπήρε το Νο1 στο daily chart Spotify Ελλάδας με 87.658 streams, 2.558 μπροστά από το BLACKOUT</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-11-27-to-carnaval-de-luz-ton-u2-mpike-sto-no4-toy-billboard-200-me</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Το Carnaval de Luz των U2 μπήκε στο Νο4 του Billboard 200 με 49.000 μονάδες, με 22.000 βινύλια σε μία εβδομάδα</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-11-27-se-alla-nea-to-parakratos-apo-ola-svarna-kai-deja-o-mani-xan</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Σε άλλα νέα: το Παρακράτος από Όλα Σβάρνα και Deja, ο Μάνι ξανά στο Aux Athens στις 18 Δεκεμβρίου και 3 κομμάτια του TOQUEL στο top 20</news:title>
     </news:news>
   </url>
 </urlset>
