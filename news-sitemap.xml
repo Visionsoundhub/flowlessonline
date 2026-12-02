@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-02-o-sadomas-giortazei-25-chronia-sto-universe-stis-5-dekemvrio</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Ο Sadomas γιορτάζει 25 χρόνια στο Universe στις 5 Δεκεμβρίου, σε ένα Σάββατο με 3 rap live στην Αθήνα</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-02-i-alicia-keys-anoigei-to-super-bowl-lxi-stis-14-fevroyarioy-</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Η Alicia Keys ανοίγει το Super Bowl LXI στις 14 Φεβρουαρίου, στην 5η εμφάνισή της σε Super Bowl</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-02-se-alla-nea-14-chronia-street-legacy-stis-26-dekemvrioy-27-c</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Σε άλλα νέα: 14 χρόνια Street Legacy στις 26 Δεκεμβρίου, 27 χρόνια Tang Ram και ο Baro Passo σε 2 πόλεις</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-12-01-i-mariah-carey-kai-oi-wham-mpikan-sto-top-10-toy-spotify-ell</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
@@ -46,30 +70,6 @@
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
       <news:title>Σε άλλα νέα: ο Bloody Hawk στο ΟΑΚΑ στις 19 Ιουνίου, ο Kool G Rap στο Arch Club στις 21 Μαρτίου και το BABALU +6 θέσεις</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-11-29-san-simera-25-chronia-choris-ton-george-harrison</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Σαν σήμερα: 25 χρόνια χωρίς τον George Harrison</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-11-29-ti-kykloforise-to-sk-to-i-kyria-thelei-tis-aeon-to-proto-alm</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Τι κυκλοφόρησε το ΣΚ: το «Η Κυρία Θέλει» της Aeon, το πρώτο άλμπουμ του ZIPER και δύο νέα singles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-11-29-ti-kykloforise-tin-paraskeyi-oi-rolling-stones-me-pente-nea-</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Τι κυκλοφόρησε την Παρασκευή: οι Rolling Stones με πέντε νέα κομμάτια στο Foreign Tongues, Loose Lips</news:title>
     </news:news>
   </url>
 </urlset>
