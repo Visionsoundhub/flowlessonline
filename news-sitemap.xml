@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-04-oi-toquel-fly-lo-kai-beyond-kykloforisan-to-ilegal-ii-me-8-k</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Οι TOQUEL, FLY LO και Beyond κυκλοφόρησαν το ILEGAL II με 8 κομμάτια, με τον TOQUEL να έχει ήδη 9 κομμάτια στο top 30 του Spotify Ελλάδας</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-04-o-drake-kanei-mesa-sto-fortnite-stis-5-dekemvrioy-tin-proti-</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Ο Drake κάνει μέσα στο Fortnite στις 5 Δεκεμβρίου την πρώτη του συναυλία μετά από 3 χρόνια</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-04-se-alla-nea-o-buzz-sto-universe-stis-6-fevroyarioy-neo-singl</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Σε άλλα νέα: ο Buzz στο Universe στις 6 Φεβρουαρίου, νέο single από TNT, Lhsto και James Instinct και το Baila των Light +14 θέσεις</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-12-03-to-blackout-toy-lex-kratise-to-no1-sto-daily-chart-spotify-e</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
@@ -46,30 +70,6 @@
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Σε άλλα νέα: 14 χρόνια Street Legacy στις 26 Δεκεμβρίου, 27 χρόνια Tang Ram και ο Baro Passo σε 2 πόλεις</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-01-i-mariah-carey-kai-oi-wham-mpikan-sto-top-10-toy-spotify-ell</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Η Mariah Carey και οι Wham μπήκαν στο top 10 του Spotify Ελλάδας, με 13 χριστουγεννιάτικα τραγούδια στο top 100</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-01-o-drake-egine-gia-9i-fora-o-koryfaios-r-b-hip-hop-kallitechn</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Ο Drake έγινε για 9η φορά ο κορυφαίος R&amp;B/Hip Hop καλλιτέχνης της χρονιάς στο Billboard, με το ICEMAN και το Janice STFU στο Νο1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-01-se-alla-nea-o-ghostface-killah-sto-gazarte-stis-22-dekemvrio</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Σε άλλα νέα: ο Ghostface Killah στο Gazarte στις 22 Δεκεμβρίου, ο Fann σε 2 πόλεις και 5 χρόνια ΕΜΕΙΣ Fest στην Ξάνθη</news:title>
     </news:news>
   </url>
 </urlset>
