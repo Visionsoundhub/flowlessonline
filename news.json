@@ -2,6 +2,48 @@
   "updated": "2026-12-10",
   "posts": [
     {
+      "id": "2026-12-10-fast-lane-diem",
+      "date": "2026-12-10",
+      "author": "Flowless Music",
+      "region": "gr",
+      "title": "Ο DieM κυκλοφορεί το Fast Lane σε παραγωγή Manos KND, διαθέσιμο από σήμερα σε όλες τις πλατφόρμες",
+      "summary": "Νέο single από τη Flowless Music. Ο DieM επιστρέφει μόνος του μπροστά στο μικρόφωνο, λίγες εβδομάδες μετά το Ole Ole Ole (Remix).",
+      "body": [
+        "Η Flowless Music κυκλοφόρησε σήμερα, 10 Δεκεμβρίου, το Fast Lane του DieM. Την παραγωγή την υπογράφει ο Manos KND και το κομμάτι ακούγεται ήδη σε Spotify, Apple Music, YouTube και Deezer.",
+        "Είναι το πρώτο solo single του DieM μετά το Ole Ole Ole (Remix) του Νοεμβρίου, που είχε κάνει μαζί με τον E Void και τον Black Vybez. Αυτή τη φορά είναι μόνος του, με έναν ήχο που πάει μπροστά χωρίς φρένο, όπως λέει και ο τίτλος.",
+        "Η δική μας ματιά ως label: θέλουμε οι καλλιτέχνες μας να βγάζουν μουσική με συνέπεια, όχι μία φορά στο τόσο. Το Fast Lane είναι ακόμα ένα βήμα σε αυτή τη διαδρομή για τον DieM.",
+        "Βάλτε το δυνατά, στείλτε το σε όποιον οδηγεί απόψε, και πείτε μας τι ακούσατε."
+      ],
+      "tags": [
+        "Flowless Music",
+        "Νέα κυκλοφορία",
+        "Ελλάδα",
+        "DieM",
+        "Manos KND"
+      ],
+      "image": "assets/news/2026-12-10-fast-lane-diem.jpg",
+      "streaming": [
+        {
+          "name": "Spotify",
+          "url": "https://digitalminds.bfan.link/fast-lane-1/spotify"
+        },
+        {
+          "name": "Apple Music",
+          "url": "https://music.apple.com/us/album/fast-lane-single/6843536650"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=5gciq4ZeSg4"
+        },
+        {
+          "name": "Deezer",
+          "url": "https://www.deezer.com/album/1161992932"
+        }
+      ],
+      "sources": [],
+      "slug": "2026-12-10-o-diem-kykloforei-to-fast-lane-se-paragogi-manos-knd-diathes"
+    },
+    {
       "id": "2026-12-10-ilegal-ii-8590119-streams-6-meres",
       "date": "2026-12-10",
       "author": "Flowless Music",
