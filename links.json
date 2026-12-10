@@ -118,6 +118,21 @@
           "url": "https://www.youtube.com/watch?v=5gciq4ZeSg4"
         }
       ]
+    },
+    {
+      "slug": "jazz-bar-ton-teraton-2",
+      "artist": "Black Vybez & VybezMadeThis",
+      "title": "Jazz Bar Ton Teraton 2",
+      "cover": "assets/news/jazz-bar-ton-teraton-2-cover.jpg",
+      "releaseDate": "2026-11-12",
+      "audienceId": "",
+      "hubId": "BLACK_VYBEZ:jazz-bar-ton-teraton-2",
+      "platforms": [
+        {
+          "name": "Apple Music",
+          "url": "https://music.apple.com/gr/album/jazz-bar-ton-teraton-2-single/6832600590"
+        }
+      ]
     }
   ]
 }
