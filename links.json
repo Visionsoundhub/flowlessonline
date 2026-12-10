@@ -95,6 +95,29 @@
           "url": "https://music.apple.com/gr/album/%CE%AC%CF%83%CE%B5-%CE%BC%CE%B5-%CE%BD%CE%B1-%CE%B1%CF%80%CE%BF%CF%84%CF%8D%CF%87%CF%89-single/6813441042?l=el"
         }
       ]
+    },
+    {
+      "slug": "fast-lane",
+      "artist": "DieM",
+      "title": "Fast Lane",
+      "cover": "assets/news/fast-lane-cover.jpg",
+      "releaseDate": "2026-12-10",
+      "audienceId": "",
+      "hubId": "FLOWLESS_MUSIC:fast-lane",
+      "platforms": [
+        {
+          "name": "Spotify",
+          "url": "https://digitalminds.bfan.link/fast-lane-1/spotify"
+        },
+        {
+          "name": "Apple Music",
+          "url": "https://music.apple.com/us/album/fast-lane-single/6843536650"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/watch?v=5gciq4ZeSg4"
+        }
+      ]
     }
   ]
 }
