@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-10-to-ilegal-ii-ton-toquel-fly-lo-kai-beyond-eftase-ta-8-590-11</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Το ILEGAL II των TOQUEL, FLY LO και Beyond έφτασε τα 8.590.119 streams σε 6 μέρες, κρατώντας ξανά και τις 8 πρώτες θέσεις του Spotify Ελλάδας</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-10-to-nitrous-toy-don-toliver-odeyei-gia-160-000-me-170-000-mon</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Το Nitrous του Don Toliver οδεύει για 160.000 με 170.000 μονάδες την πρώτη εβδομάδα, απειλώντας το ρεκόρ των 162.000 του OCTANE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-10-se-alla-nea-to-to-xeis-me-ta-logia-toy-kidd-39-theseis-nea-k</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Σε άλλα νέα: το TO XEIS ME TA LOGIA του Kidd +39 θέσεις, νέα κομμάτια από Akylas και Μαζωνάκη με Φοίβο και η έφεση για τον θάνατο του Οδυσσέα των Razastarr</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-12-09-kai-ta-10-kommatia-toy-mpastard0s-toy-lex-vriskontai-sto-top</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
@@ -46,30 +70,6 @@
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Σε άλλα νέα: Twinsanity και Road Duck στο Gazarte στις 29 Ιανουαρίου, 15 κομμάτια του Μαζωνάκη στη λίστα και το Cocaina Marijuana +19 θέσεις</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-07-to-ilegal-ii-krata-gia-3i-mera-tis-8-protes-theseis-toy-spot</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Το ILEGAL II κρατά για 3η μέρα τις 8 πρώτες θέσεις του Spotify Ελλάδας, με τον TOQUEL να έχει 17 κομμάτια στο top 40</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-07-to-tidal-afairei-apo-tis-9-dekemvrioy-ola-ta-100-ai-kommatia</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Το Tidal αφαιρεί από τις 9 Δεκεμβρίου όλα τα 100% AI κομμάτια, περίπου 27 εκατομμύρια τραγούδια</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-07-se-alla-nea-i-eva-lazarus-gia-1i-fora-stin-ellada-stis-26-fe</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Σε άλλα νέα: η Eva Lazarus για 1η φορά στην Ελλάδα στις 26 Φεβρουαρίου, 15 κομμάτια από Το Σφάλμα και το Last Christmas +25 θέσεις</news:title>
     </news:news>
   </url>
 </urlset>
