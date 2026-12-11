@@ -2225,34 +2225,33 @@
       "slug": "2026-11-18-se-alla-nea-ta-paidia-tis-skonis-ton-ethismos-15-theseis-sto"
     },
     {
-      "id": "2026-11-13-ethismos-bres-no2-no3-daily-chart-spotify",
-      "date": "2026-11-13",
+      "id": "2026-11-12-jazz-bar-ton-teraton-2-black-vybez-vybezmadethis",
+      "date": "2026-11-12",
       "author": "Flowless Music",
       "region": "gr",
-      "title": "Τα Ta Paidia Tis Skonis των Ethismos με τον Melow και το SUVS των Bres μπήκαν στο Νο2 και Νο3 του daily chart Spotify Ελλάδας με 59.119 και 53.335 streams",
-      "summary": "Δύο νέα κομμάτια έκαναν την πρώτη τους εβδομάδα με πάνω από 439.000 streams το καθένα, με το Baba Yaga των Light να μένει Νο1 με 93.227.",
+      "title": "Black Vybez & VybezMadeThis: το Jazz Bar Ton Teraton 2 κυκλοφορεί από τη Flowless Music",
+      "summary": "Νέα κυκλοφορία από τη Flowless Music. Το Jazz Bar Ton Teraton 2 ακούγεται ήδη σε Apple Music.",
       "body": [
-        "Το Ta Paidia Tis Skonis των Ethismos με τον Melow βρίσκεται στο Νο2 του daily chart Spotify Ελλάδας της 11ης Νοεμβρίου με 59.119 streams, και το SUVS των Bres με τους Light και Quervo στο Νο3 με 53.335. Και τα δύο κομμάτια έχουν συμπληρώσει 7 μέρες στο chart και βρίσκονται πίσω μόνο από το Baba Yaga των Light, που κρατά το Νο1 με 93.227 streams.",
-        "Το Ta Paidia Tis Skonis έχει 444.574 streams συνολικά, δηλαδή περίπου 63.500 τη μέρα, και το SUVS 439.386, περίπου 62.800 τη μέρα. Η διαφορά τους στο εβδομαδιαίο σύνολο είναι 5.188 streams. Το Ta Paidia Tis Skonis έχασε 10.444 streams σε μία μέρα, από 69.563 σε 59.119, ενώ το SUVS έχασε 1.994, από 55.329 σε 53.335.",
-        "Η απόσταση από το Νο1 είναι 34.108 streams για το Νο2 και 39.892 για το Νο3. Το Baba Yaga είναι στην 21η μέρα του στο chart και έχει 2.826.770 streams συνολικά, με πτώση 2.311 σε μία μέρα. Είναι πάνω από το Νο2 κατά 58%, και όσο κρατά αυτόν τον ρυθμό το Νο1 αλλάζει δύσκολα.",
-        "Από τη δική μας πλευρά ως label, το ενδιαφέρον είναι ότι δύο κυκλοφορίες της ίδιας εβδομάδας κράτησαν πάνω από 53.000 streams την έβδομη μέρα. Συνήθως το ντεμπούτο ενός κομματιού πέφτει απότομα μέσα σε 3 με 4 μέρες. Εδώ η καμπύλη είναι σχετικά επίπεδη, και το SUVS με τους Light μέσα δείχνει ότι τα featuring ανάμεσα σε ονόματα του chart λειτουργούν σαν πολλαπλασιαστής.",
-        "Το top 10 της ημέρας μαζεύει 541.860 streams. Το ερώτημα για τις επόμενες μέρες είναι αν το Ta Paidia Tis Skonis θα πέσει κάτω από τα 55.000 και θα δώσει το Νο2 στο SUVS, που πέφτει πιο αργά. Οι δύο καμπύλες είναι πολύ κοντά και η σειρά τους μπορεί να αλλάξει."
+        "Η Flowless Music κυκλοφόρησε το Jazz Bar Ton Teraton 2 του/της Black Vybez & VybezMadeThis. Το κομμάτι είναι διαθέσιμο σε Apple Music.",
+        "Βάλτε το δυνατά και πείτε μας τι ακούσατε."
       ],
       "tags": [
-        "Hip Hop",
-        "Trap",
+        "Flowless Music",
+        "Νέα κυκλοφορία",
         "Ελλάδα",
-        "Spotify"
+        "Black Vybez",
+        "VybezMadeThis"
       ],
-      "image": "",
-      "streaming": [],
-      "sources": [
+      "image": "assets/news/2026-11-12-jazz-bar-ton-teraton-2-black-vybez-vybezmadethis.jpg",
+      "streaming": [
         {
-          "name": "kworb Spotify Daily Chart Ελλάδα 2026/11/11",
-          "url": "https://kworb.net/spotify/country/gr_daily.html"
+          "name": "Apple Music",
+          "url": "https://music.apple.com/gr/album/jazz-bar-ton-teraton-2-single/6832600590"
         }
       ],
-      "slug": "2026-11-13-ta-ta-paidia-tis-skonis-ton-ethismos-me-ton-melow-kai-to-suv"
+      "sources": [],
+      "auto": true,
+      "slug": "2026-11-12-black-vybez-vybezmadethis-to-jazz-bar-ton-teraton-2-kyklofor"
     }
   ]
 }
