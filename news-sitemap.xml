@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-13-san-simera-beyonce-surprise-album</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>Σαν σήμερα το 2013 η Beyoncé κυκλοφόρησε χωρίς καμία προειδοποίηση το Beyoncé, ένα visual album που άλλαξε τον τρόπο των εκπλήξεων</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-13-roundup-ellada-enorkos-8-trannos</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>Ο Ένορκος 8 βγάζει το πρώτο του ολοκληρωμένο album, ενώ ο Trannos γεμίζει τη δεκάδα του Spotify Ελλάδας με νέα κομμάτια</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-13-roundup-diethni-new-music-friday</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>Οι κυκλοφορίες της εβδομάδας: live album από Ariana Grande και Noah Kahan, η μουσική των Justice για το GTA VI και το Turnstiles του Billy Joel στα 50</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-12-11-o-saske-kykloforise-to-saskepticism-vol-3-me-20-kommatia-kai</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
@@ -22,62 +46,6 @@
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Σε άλλα νέα: το ILEGAL II έκλεισε την εβδομάδα με 9.749.795 streams, νέο album από τον Dani Gambino και το Poses Fores του Bres +70 θέσεις</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-10-o-diem-kykloforei-to-fast-lane-se-paragogi-manos-knd-diathes</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-10</news:publication_date>
-      <news:title>Ο DieM κυκλοφορεί το Fast Lane σε παραγωγή Manos KND, διαθέσιμο από σήμερα σε όλες τις πλατφόρμες</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-10-to-ilegal-ii-ton-toquel-fly-lo-kai-beyond-eftase-ta-8-590-11</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-10</news:publication_date>
-      <news:title>Το ILEGAL II των TOQUEL, FLY LO και Beyond έφτασε τα 8.590.119 streams σε 6 μέρες, κρατώντας ξανά και τις 8 πρώτες θέσεις του Spotify Ελλάδας</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-10-to-nitrous-toy-don-toliver-odeyei-gia-160-000-me-170-000-mon</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-10</news:publication_date>
-      <news:title>Το Nitrous του Don Toliver οδεύει για 160.000 με 170.000 μονάδες την πρώτη εβδομάδα, απειλώντας το ρεκόρ των 162.000 του OCTANE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-10-se-alla-nea-to-to-xeis-me-ta-logia-toy-kidd-39-theseis-nea-k</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-10</news:publication_date>
-      <news:title>Σε άλλα νέα: το TO XEIS ME TA LOGIA του Kidd +39 θέσεις, νέα κομμάτια από Akylas και Μαζωνάκη με Φοίβο και η έφεση για τον θάνατο του Οδυσσέα των Razastarr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-09-kai-ta-10-kommatia-toy-mpastard0s-toy-lex-vriskontai-sto-top</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Και τα 10 κομμάτια του MPASTARD0S του ΛΕΞ βρίσκονται στο top 88 του Spotify Ελλάδας, με 9 από αυτά να ανεβαίνουν έως και 34 θέσεις</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-09-i-vevo-kleinei-meta-apo-17-chronia-kai-250-disekatommyria-pr</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Η Vevo κλείνει μετά από 17 χρόνια και 250 δισεκατομμύρια προβολές, με τη μεταβίβαση να ολοκληρώνεται στις 30 Μαρτίου 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-09-se-alla-nea-to-proto-album-toy-enorkoy-8-o-mani-xana-sto-arc</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Σε άλλα νέα: το πρώτο album του Ένορκου 8, ο Μάνι ξανά στο ARCH στις 18 Δεκεμβρίου και το Connect του Bres +6 θέσεις</news:title>
     </news:news>
   </url>
 </urlset>
