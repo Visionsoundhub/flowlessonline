@@ -316,6 +316,27 @@ ${posts.slice(0, 20).map(p => `<item>
 `;
   await writeFile(path.join(ROOT, 'feed.xml'), rss);
 
+
+  // Στατικά νέα μέσα στο HTML (για Google και αργά κινητά) + ελαφρύ αρχείο για την αρχική
+  const REG = { gr: 'Ελλάδα', intl: 'Εξωτερικό' };
+  const latest = posts.slice(0, 3);
+  await writeFile(path.join(ROOT, 'news-latest.json'), JSON.stringify({ updated: data.updated, posts: latest }) + '\n');
+  const homeCards = latest.map(p => `<a class="news-card" href="/news/${p.slug}">${p.image ? `<div class="news-thumb"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"></div>` : ''}<div class="news-card-body"><span class="news-region">${REG[p.region] || ''}</span><h3 class="news-card-title">${esc(p.title)}</h3><p class="news-card-sum">${esc(p.summary || '')}</p></div></a>`).join('\n');
+  const listCards = posts.slice(0, 30).map(p => `<article class="news-item" data-region="${p.region || ''}"><div class="news-item-body"><div class="news-meta"><span class="news-region">${REG[p.region] || ''}</span><time class="news-date" datetime="${p.date}">${p.date}</time></div><h2 class="news-item-title"><a href="/news/${p.slug}">${esc(p.title)}</a></h2><p class="news-sum">${esc(p.summary || '')}</p></div></article>`).join('\n');
+  const inject = async (file, id, html) => {
+    const f = path.join(ROOT, file);
+    let src = await readFile(f, 'utf8');
+    const open = new RegExp(`<div[^>]*id="${id}"[^>]*>`).exec(src);
+    if (!open) return;
+    const start = open.index + open[0].length;
+    const endMark = '<!--/STATIC--></div>';
+    const end = src.startsWith('<!--STATIC-->', start) ? src.indexOf(endMark, start) + endMark.length : src.indexOf('</div>', start) + 6;
+    src = src.slice(0, start) + `<!--STATIC-->\n${html}\n${endMark}` + src.slice(end);
+    await writeFile(f, src);
+  };
+  await inject('index.html', 'newsGrid', homeCards);
+  await inject('news.html', 'newsList', listCards);
+
   // Γράψε πίσω τα slugs
   await writeFile(file, JSON.stringify({ updated: data.updated, posts }, null, 2) + '\n');
 

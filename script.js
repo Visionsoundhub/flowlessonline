@@ -49,7 +49,7 @@ const STRINGS = {
     release_listen: 'Listen — soon',
     roster_label: 'The roster',
     roster_title: 'Choose frequency',
-    console_hint: 'SOLO = open channel',
+    console_hint: 'Tap SOLO on an artist to hear and see more',
     playlist_title: 'All our tracks',
     playlist_soon: 'The label Spotify playlist drops here soon.',
     news_label: 'Music news',
@@ -473,7 +473,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 function renderNews() {
   const grid = document.getElementById('newsGrid');
   if (!grid) return;
-  fetch('/news.json?_=' + Date.now())
+  fetch('/news-latest.json?_=' + Date.now())
     .then(r => r.json())
     .then(data => {
       const posts = (data.posts || []).sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 3);
