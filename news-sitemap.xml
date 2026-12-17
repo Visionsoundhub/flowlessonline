@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-17-mia-evdomada-meta-toys-treis-neoys-diskoys-to-rouleta-toy-tr</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Μία εβδομάδα μετά τους τρεις νέους δίσκους, το ROULETA του Trannos έπεσε στις 90.489 streams και το MASSARI κλείνει 13 μέρες στο Νο1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-17-o-eminem-xeperase-ta-400-ekatommyria-pistopoiimena-units-sti</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Ο Eminem ξεπέρασε τα 400 εκατομμύρια πιστοποιημένα units στην RIAA και πήρε 7 νέα Diamond, ανάμεσά τους το Recovery και το The Monster</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-17-se-alla-nea-neo-single-apo-toys-ganja-rocks-i-aeon-sto-gagar</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Σε άλλα νέα: νέο single από τους Ganja Rocks, η Aeon στο Gagarin στις 5/2 και το Last Christmas ανεβαίνει 21 θέσεις στο Νο55</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-12-16-to-anekdoto-thelima-theoy-toy-mazonaki-mpike-sto-no10-toy-sp</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
@@ -46,30 +70,6 @@
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>Σε άλλα νέα: το MASSARI κλείνει 11 μέρες στο Νο1, το Ραπ απ' τα Νότια στο Γκάζι στις 18/12 και νέα κομμάτια από Irene και Risus Nox</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-14-trannos-saske-kai-dani-gambino-evalan-42-nea-kommatia-sto-sp</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Trannos, Saske και Dani Gambino έβαλαν 42 νέα κομμάτια στο Spotify Ελλάδας, αλλά το MASSARI κρατά το Νο1 για 10η μέρα</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-14-to-nitrous-toy-don-toliver-kanei-ntempoyto-sto-no1-toy-billb</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Το Nitrous του Don Toliver κάνει ντεμπούτο στο Νο1 του Billboard 200 με 207.000 μονάδες, η καλύτερη εβδομάδα της καριέρας του</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-14-se-alla-nea-o-dj-mode-pagkosmios-protathlitis-sto-ida-scratc</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Σε άλλα νέα: ο DJ Mode παγκόσμιος πρωταθλητής στο IDA Scratch, 9 κομμάτια από την Expe και sold out το ΕΜΕΙΣ Fest της 19ης Δεκεμβρίου</news:title>
     </news:news>
   </url>
 </urlset>
