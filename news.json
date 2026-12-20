@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "posts": [
+    {
+      "id": "2026-12-20-gr-kyklofories-savvatokyriako",
+      "date": "2026-12-20",
+      "author": "Θοδωρής Παρασχάκης Νταμάς",
+      "region": "gr",
+      "title": "RICTA και IZW με νέους δίσκους στην ελληνική σκηνή αυτή την εβδομάδα",
+      "summary": "Δύο ολοκληρωμένα albums, το Eighteen Plus του RICTA και το Redemption Arc του IZW, και νέα singles από Kas, The Plug και Sadomas και από τον RACK.",
+      "body": [
+        "Ο RICTA κυκλοφόρησε το album Eighteen Plus με 9 κομμάτια. Την παραγωγή υπογράφουν οι Prodbybigp, Reddy A, Ioannis, Night Grind, mi368, Asend και Mister White, ενώ συμμετέχουν οι 2shots, SHELBY, HGEMONA$, Kara, Rafa, Yanek, Alecc και Rima. Ο δίσκος βγαίνει από τις City Center και Stay Independent. Ο IZW έβγαλε το Redemption Arc με 8 κομμάτια, παραγωγή από τους Dimitris Koufoudakis, Zahos και Exus186, και καλεσμένους τους Septimo και MFS. Τα scratches έκανε ο Mista, ενώ την ηχογράφηση, τη μίξη και το mastering ανέλαβε ο Exus186 στο Hotbox Studio.",
+        "Στα singles, οι Kas, The Plug και Sadomas κυκλοφόρησαν το Slum, κομμάτι από το επερχόμενο album τους Sierra Nevada, με παραγωγή του The Plug, από τις PHAT και Stay Independent. Ο RACK έβγαλε τα FORTUNA και FINALE από την Barcode Entertainment, με παραγωγή των MENJU και OGE στο πρώτο και του MENJU στο δεύτερο."
+      ],
+      "tags": [
+        "Ελλάδα",
+        "Κυκλοφορίες",
+        "RICTA",
+        "IZW"
+      ],
+      "image": "assets/news/2026-12-20-gr-kyklofories-savvatokyriako.jpg",
+      "sources": [
+        {
+          "name": "Rapnroll",
+          "url": "https://www.rapnroll.gr/o_ricta_kykloforise_neo_album_me_titlo_eighteen_plus/"
+        },
+        {
+          "name": "Rapnroll",
+          "url": "https://www.rapnroll.gr/kykloforise_to_neo_album_tou_izw_me_titlo_redemption_arc/"
+        },
+        {
+          "name": "Rapnroll",
+          "url": "https://www.rapnroll.gr/kas_the_plug_kai_sadomas_kykloforisan_neo_single_me_titlo_slum/"
+        },
+        {
+          "name": "Rapnroll",
+          "url": "https://www.rapnroll.gr/o_rack_kykloforise_ta_singles_fortuna_kai_finale/"
+        }
+      ],
+      "slug": "2026-12-20-ricta-kai-izw-me-neoys-diskoys-stin-elliniki-skini-ayti-tin-"
+    },
+    {
+      "id": "2026-12-20-intl-kyklofories-savvatokyriako",
+      "date": "2026-12-20",
+      "author": "Θοδωρής Παρασχάκης Νταμάς",
+      "region": "intl",
+      "title": "Genesis, Stray Kids και Lulu στις κυκλοφορίες της Παρασκευής 18 Δεκεμβρίου",
+      "summary": "Οι Genesis επανεκδίδουν δύο κλασικά albums για τα 50 χρόνια τους, ενώ οι Stray Kids και η Lulu έχουν νέο υλικό.",
+      "body": [
+        "Οι Genesis επέστρεψαν με εκδόσεις 50ής επετείου των A Trick of the Tail και Wind & Wuthering. Και τα δύο έφτασαν στο Top 10 όταν κυκλοφόρησαν αρχικά. Οι Stray Kids έβγαλαν τη συλλογή SKZ-REPLAY 2026 Pt.2 με 21 κομμάτια, ανάμεσά τους το νέο Irreplaceable και η κορεάτικη εκδοχή του Christmas Love. Οι Public Service Broadcasting κυκλοφόρησαν το Live At Alexandra Palace, με τη μεγαλύτερη συναυλία τους, όπου γιόρτασαν τα 10+1 χρόνια από το δεύτερο album τους The Race For Space.",
+        "Στα singles, η Lulu επιστρέφει με το Screaming For Love από το 16ο studio album της, Let The Girl Sing Out. Οι Shed Seven έβγαλαν το Winter πριν από το ομώνυμο έβδομο album τους τον Ιανουάριο. Οι X Ambassadors κυκλοφόρησαν το EP Incomplete με το νέο Natty Wine, και η Natalie Imbruglia το Darling There's Another Me. Οι South Arcade έβγαλαν το τελευταίο τους EP, Welcome 2 The Real World."
+      ],
+      "tags": [
+        "Εξωτερικό",
+        "Κυκλοφορίες",
+        "Genesis",
+        "Stray Kids"
+      ],
+      "image": "assets/news/2026-12-20-intl-kyklofories-savvatokyriako.jpg",
+      "sources": [
+        {
+          "name": "Official Charts",
+          "url": "https://www.officialcharts.com/chart-news/new-music-friday-songs-singles-albums-18-december-2026/"
+        }
+      ],
+      "slug": "2026-12-20-genesis-stray-kids-kai-lulu-stis-kyklofories-tis-paraskeyis-"
+    },
     {
       "id": "2026-12-19-jamie-miller-babydoll",
       "date": "2026-12-19",
@@ -1048,75 +1112,6 @@
         }
       ],
       "slug": "2026-12-08-to-the-dark-side-of-the-moon-ton-pink-floyd-ftanei-tis-1-000"
-    },
-    {
-      "id": "2026-12-08-se-alla-nea-twinsanity-mazonakis-roi",
-      "date": "2026-12-08",
-      "author": "Flowless Music",
-      "region": "gr",
-      "title": "Σε άλλα νέα: Twinsanity και Road Duck στο Gazarte στις 29 Ιανουαρίου, 15 κομμάτια του Μαζωνάκη στη λίστα και το Cocaina Marijuana +19 θέσεις",
-      "summary": "Πέντε σύντομα νέα από την ελληνική σκηνή, από ένα κοινό live hip hop και dub μέχρι τις ανόδους της εβδομάδας στο Spotify Ελλάδας.",
-      "body": [
-        "Οι Twinsanity και οι Road Duck παίζουν μαζί την Παρασκευή 29 Ιανουαρίου στο Ground Stage του Gazarte, σε μια βραδιά που μπλέκει hip hop και psychedelic dub. Οι Twinsanity ανεβαίνουν με τον Invisible Sounds και τον Dj Micro στα decks, οι Road Duck με 7μελή μπάντα. Ανοίγουν η El Stefanato και ο DJ Junk 33. Τα early bird εισιτήρια κοστίζουν 12 ευρώ, η προπώληση 15 και η πόρτα 18.",
-        "Ο Γιώργος Μαζωνάκης έχει 15 κομμάτια στο daily chart Spotify Ελλάδας της 6ης Δεκεμβρίου. Το Ores Mikres ανέβηκε 5 θέσεις στο Νο14 με 35.707 streams και μετράει 779 μέρες στη λίστα, ενώ το Inopnevma Ftino ανέβηκε 11 θέσεις στο Νο39.",
-        "Το Cocaina Marijuana του Roi 6/12 με τον Lived έκανε το μεγαλύτερο άλμα στο top 30 της ίδιας λίστας, 19 θέσεις πάνω στο Νο30 με 26.824 streams.",
-        "Το AUTOS του Sicario με τον Beyond ανέβηκε 20 θέσεις και μπήκε στο Νο40 με 25.415 streams. Ο Beyond είναι ταυτόχρονα στα 8 κομμάτια του ILEGAL II που κρατούν το top 8.",
-        "Δέκα χριστουγεννιάτικα τραγούδια βρίσκονται πλέον στο top 100. Το Jingle Bell Rock του Bobby Helms ανέβηκε 21 θέσεις στο Νο32, το Rockin' Around The Christmas Tree της Brenda Lee 14 θέσεις στο Νο43 και το Holly Jolly Christmas του Michael Bublé 36 θέσεις στο Νο87."
-      ],
-      "tags": [
-        "Hip Hop",
-        "Ελλάδα",
-        "Live",
-        "Spotify"
-      ],
-      "image": "assets/news/2026-12-08-se-alla-nea-twinsanity-mazonakis-roi.jpg",
-      "streaming": [],
-      "sources": [
-        {
-          "name": "rapnroll.gr, Twinsanity & Road Duck ζωντανά στην Αθήνα 29/1",
-          "url": "https://www.rapnroll.gr/twinsanity_kai_road_duck_zwntana_stin_athina_29_1/"
-        },
-        {
-          "name": "kworb Spotify Daily Chart Ελλάδα 2026/12/06",
-          "url": "https://kworb.net/spotify/country/gr_daily.html"
-        }
-      ],
-      "slug": "2026-12-08-se-alla-nea-twinsanity-kai-road-duck-sto-gazarte-stis-29-ian"
-    },
-    {
-      "id": "2026-12-07-toquel-ilegal-ii-17-kommatia-top-40",
-      "date": "2026-12-07",
-      "author": "Flowless Music",
-      "region": "gr",
-      "title": "Το ILEGAL II κρατά για 3η μέρα τις 8 πρώτες θέσεις του Spotify Ελλάδας, με τον TOQUEL να έχει 17 κομμάτια στο top 40",
-      "summary": "Στο daily chart της 5ης Δεκεμβρίου τα 8 κομμάτια του ILEGAL II έμειναν στις θέσεις 1 έως 8 για τρίτη συνεχόμενη μέρα, με το MASSARI στο Νο1 και 378.084 streams.",
-      "body": [
-        "Το ILEGAL II των TOQUEL, FLY LO και Beyond κράτησε για τρίτη συνεχόμενη μέρα και τις 8 πρώτες θέσεις του daily chart Spotify Ελλάδας. Στη λίστα της 5ης Δεκεμβρίου το MASSARI είναι στο Νο1 με 378.084 streams και ακολουθούν με την ίδια σειρά τα AI, MASHALLAH, PARALLILOI DROMOI, SIDERA, TOUCHDOWN, XANA και GIA MAS.",
-        "Τα 8 κομμάτια του δίσκου μάζεψαν μαζί 1.746.199 streams μέσα σε μία μέρα. Σε σχέση με την προηγούμενη λίστα έχασαν 740.525, δηλαδή περίπου 30%, κάτι αναμενόμενο από την τρίτη μέρα μιας κυκλοφορίας. Το MASSARI έπεσε κατά 116.403 και το AI κατά 116.792, με το AI να μένει στο Νο2 με 263.504.",
-        "Ο TOQUEL έχει συνολικά 17 κομμάτια στις 40 πρώτες θέσεις. Εκτός από τα 8 νέα, ανέβηκαν και παλιότερα: το POIOS NA SOU TO PEI 7 θέσεις στο Νο15 με 40.733 streams, το GEITONIA KAI TILEFONO με τον Bloody Hawk 7 θέσεις στο Νο17 και το XIMEROMA με τον Saske 11 θέσεις στο Νο28. Το MORE PUTA με τον RACK ανέβηκε 12 θέσεις στο Νο39.",
-        "Πρώτο κομμάτι εκτός δίσκου είναι το KAKO DUO του Ivan Greko με τον Light στο Νο9, με 88.690 streams στην τρίτη του μέρα. Ο Light κρατά το Baba Yaga στο Νο10 με 69.185 και ήταν από τα λίγα κομμάτια του top 10 που ανέβηκαν σε streams. Το Baila του με τον Arab ανέβηκε 9 θέσεις στο Νο12, ενώ τα DRAKOS και BLACKOUT του ΛΕΞ βρίσκονται στο Νο11 και Νο13.",
-        "Σαν label βλέπουμε κάτι πιο σημαντικό από το Νο1. Όταν ένας δίσκος κλειδώνει όλο το top 8, ο ακροατής δεν πατάει απλώς το single, ακούει το άλμπουμ από την αρχή ως το τέλος. Και το ότι ανεβαίνουν μαζί και τα παλιά κομμάτια του TOQUEL δείχνει ότι κάθε νέα δουλειά φέρνει κόσμο σε όλο τον κατάλογο. Για έναν ανεξάρτητο καλλιτέχνη αυτό είναι το πιο χρήσιμο αποτέλεσμα, γιατί τα streams συνεχίζουν να έρχονται και όταν περάσει ο θόρυβος της πρώτης εβδομάδας.",
-        "Το επόμενο τεστ είναι η πρώτη εβδομάδα. Αν το MASSARI μείνει πάνω από 250.000 τη μέρα μέχρι την 9η Δεκεμβρίου, θα μιλάμε για άλμπουμ που κρατάει και όχι μόνο για δυνατή πρεμιέρα. Από την άλλη, τα χριστουγεννιάτικα ανεβαίνουν, με το Last Christmas στο Νο27 και το All I Want for Christmas Is You στο Νο33, και θα πιέσουν όλο το κάτω μισό της λίστας τις επόμενες μέρες."
-      ],
-      "tags": [
-        "Trap",
-        "Ελλάδα",
-        "Spotify",
-        "Charts"
-      ],
-      "image": "assets/news/2026-12-07-toquel-ilegal-ii-17-kommatia-top-40.jpg",
-      "streaming": [],
-      "sources": [
-        {
-          "name": "kworb Spotify Daily Chart Ελλάδα 2026/12/05",
-          "url": "https://kworb.net/spotify/country/gr_daily.html"
-        },
-        {
-          "name": "rapnroll.gr, TOQUEL, FLY LO και Beyond ILEGAL II",
-          "url": "https://www.rapnroll.gr/toquel_fly_lo_kai_beyond_kykloforisan_neo_album_me_titlo_ilegal_ii/"
-        }
-      ],
-      "slug": "2026-12-07-to-ilegal-ii-krata-gia-3i-mera-tis-8-protes-theseis-toy-spot"
     }
   ]
 }

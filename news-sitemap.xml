@@ -1,35 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-20-ricta-kai-izw-me-neoys-diskoys-stin-elliniki-skini-ayti-tin-</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-20</news:publication_date>
+      <news:title>RICTA και IZW με νέους δίσκους στην ελληνική σκηνή αυτή την εβδομάδα</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-20-genesis-stray-kids-kai-lulu-stis-kyklofories-tis-paraskeyis-</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-20</news:publication_date>
+      <news:title>Genesis, Stray Kids και Lulu στις κυκλοφορίες της Παρασκευής 18 Δεκεμβρίου</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-12-19-jamie-miller-o-oyalos-poy-pige-to-babydoll-sto-no1-tis-vreta</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
       <news:publication_date>2026-12-19</news:publication_date>
       <news:title>Jamie Miller: ο Ουαλός που πήγε το Babydoll στο Νο1 της Βρετανίας</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-17-mia-evdomada-meta-toys-treis-neoys-diskoys-to-rouleta-toy-tr</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Μία εβδομάδα μετά τους τρεις νέους δίσκους, το ROULETA του Trannos έπεσε στις 90.489 streams και το MASSARI κλείνει 13 μέρες στο Νο1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-17-o-eminem-xeperase-ta-400-ekatommyria-pistopoiimena-units-sti</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Ο Eminem ξεπέρασε τα 400 εκατομμύρια πιστοποιημένα units στην RIAA και πήρε 7 νέα Diamond, ανάμεσά τους το Recovery και το The Monster</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-17-se-alla-nea-neo-single-apo-toys-ganja-rocks-i-aeon-sto-gagar</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Σε άλλα νέα: νέο single από τους Ganja Rocks, η Aeon στο Gagarin στις 5/2 και το Last Christmas ανεβαίνει 21 θέσεις στο Νο55</news:title>
     </news:news>
   </url>
 </urlset>
