@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-21-ivan-greko-kai-ricta-evalan-20-nea-kommatia-sto-spotify-ella</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Ivan Greko και RICTA έβαλαν 20 νέα κομμάτια στο Spotify Ελλάδας, αλλά το MASSARI κλείνει 17 μέρες στο Νο1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-21-i-periodeia-the-fall-off-toy-j-cole-ekleise-me-140-ekatommyr</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Η περιοδεία The Fall Off του J. Cole έκλεισε με 140 εκατομμύρια δολάρια και 1,083 εκατομμύρια εισιτήρια σε 72 συναυλίες</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://flowlessmusic.gr/news/2026-12-21-se-alla-nea-o-rack-sto-no4-me-to-fortuna-to-baba-yaga-perna-</loc>
+    <news:news>
+      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>Σε άλλα νέα: ο RACK στο Νο4 με το FORTUNA, το Baba Yaga περνά τα 5 εκατομμύρια streams και ο RICTA στο WE στις 9/1</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://flowlessmusic.gr/news/2026-12-20-ricta-kai-izw-me-neoys-diskoys-stin-elliniki-skini-ayti-tin-</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
