@@ -355,8 +355,8 @@ if (dotsCanvas && !matchMedia('(prefers-reduced-motion: reduce)').matches && mat
     else { cancelAnimationFrame(raf); raf = null; }
   }).observe(hero);
 
-  let rto;
-  addEventListener('resize', () => { clearTimeout(rto); rto = setTimeout(build, 200); });
+  let rto, rw = innerWidth;
+  addEventListener('resize', () => { if (innerWidth === rw) return; rw = innerWidth; clearTimeout(rto); rto = setTimeout(build, 200); });
   build();
   raf = requestAnimationFrame(draw);
 }
@@ -456,8 +456,8 @@ if (cablesSvg) {
     });
     document.addEventListener('mouseleave', () => { mouse.x = -9999; mouse.y = -9999; });
   }
-  let cto;
-  addEventListener('resize', () => { clearTimeout(cto); cto = setTimeout(build, 200); });
+  let cto, cw = innerWidth;
+  addEventListener('resize', () => { if (innerWidth === cw) return; cw = innerWidth; clearTimeout(cto); cto = setTimeout(build, 200); });
   build();
 }
 

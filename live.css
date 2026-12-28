@@ -22,13 +22,13 @@
 @media(hover:hover) and (pointer:fine){.lbtn:hover{background:var(--cream)}.lbtn.dark:hover{background:#23261d}.lbtn.line:hover{background:rgba(240,229,206,.12)}}
 
 /* ---- Αφίσα ---- */
-.lhero{position:relative;min-height:100svh;padding:88px 0 40px;display:flex;align-items:center}
+.lhero{position:relative;min-height:calc(var(--svh,1svh)*100);padding:88px 0 40px;display:flex;align-items:center}
 .lhero-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center}
 /* Τα κομμάτια μένουν μέσα στο πρώτο μέρος: χώνονται κάτω από το πράσινο και πίσω από τα γράμματα */
 #stage{position:absolute;left:0;top:0;width:100%;height:100%;z-index:3;pointer-events:none}
 .ltext{position:relative;z-index:4}
 .ltext .lbtn.line:not(:hover){background:#050605}
-.lposter{position:relative;height:min(82svh,820px);aspect-ratio:4/5;display:grid;place-items:center}
+.lposter{position:relative;height:min(var(--svh,1svh)*82,820px);aspect-ratio:4/5;display:grid;place-items:center}
 .lposter img{position:relative;width:100%;height:100%;object-fit:cover;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .lposter img.gl{opacity:0}
 /* κρύβεται πίσω από την αφίσα και φαίνεται όταν σπάσει */
@@ -89,7 +89,7 @@
 @media(max-width:860px){
   .lhero{padding:76px 0 30px;align-items:flex-start}
   .lhero-in{grid-template-columns:minmax(0,1fr);gap:18px}
-  .lposter{order:-1;width:100%;height:auto;max-height:62svh;margin-inline:auto;width:min(100%,calc(62svh*.8))}
+  .lposter{order:-1;width:100%;height:auto;max-height:calc(var(--svh,1svh)*62);margin-inline:auto;width:min(100%,calc(var(--svh,1svh)*49.6))}
   .lhero h1{font-size:clamp(2.5rem,12.4vw,5rem)}
   .lhero h1 small{display:none}
   .ltext::before{content:"";position:absolute;inset:-18px calc(50% - 50vw) -30px;z-index:-1;background:linear-gradient(transparent,#050605 26px)}
@@ -119,7 +119,8 @@
 .nl-info p{margin-top:10px;font-size:clamp(1rem,1.4vw,1.2rem)}
 .nl-info p b{color:var(--lime);font-weight:600}
 /* scroll: ο ράπερ ανεβαίνει και μπαίνει μπροστά στον τίτλο */
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+/* μόνο με ποντίκι: στο iPhone η κίνηση που ακολουθεί το scroll τρεμοπαίζει */
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
   .nextlive{view-timeline:--nl block}
   .nl-stack img{animation:nlm linear both;animation-timeline:--nl;animation-range:entry 0% cover 60%}
   @keyframes nlm{from{translate:0 70px}to{translate:0 0}}
@@ -137,3 +138,24 @@
 .hero-live[hidden]{display:none}
 .hero-live:active{transform:scale(.97)}
 .hero-live:focus-visible{outline:3px solid #f0e5ce;outline-offset:3px}
+
+/* ---- Από τις 19:00: οι πόρτες άνοιξαν, ανάβουν τα φώτα ---- */
+.live-page .lhero,.live-page .lacts{transition:background-color .7s,color .7s}
+.is-on .lhero{background:var(--lime);color:var(--coal)}
+.is-on .lhero :is(h1 small,.lfacts,.lfacts b,.lbehind,.lbehind span){color:var(--coal)}
+.is-on .ltext .lbtn{background:var(--coal);color:var(--lime)}
+.is-on .ltext .lbtn#share{background:var(--lime);color:var(--coal);box-shadow:inset 0 0 0 2px var(--coal)}
+.is-on .lhero :focus-visible{outline-color:var(--coal)}
+.is-on .ltext::before{background:linear-gradient(transparent,var(--lime) 26px)}
+.is-on .lacts{background:var(--coal);color:var(--lime)}
+.is-on :is(.act,.lside){border-color:var(--lime)}
+.is-on .lside p+p{border-color:var(--lime)}
+.is-on .act .run{background:var(--lime);color:var(--coal)}
+.is-on .act .run b:nth-child(even){color:var(--coal)}
+.is-on .nl-info{background:linear-gradient(transparent 96px,var(--lime) 96px);color:var(--coal)}
+.is-on .nl-info p b{color:inherit}
+.is-on .nl-info .lbtn{background:var(--coal);color:var(--lime)}
+.hero-live span[hidden]{display:none}
+.hero-live .now::before{content:'';display:inline-block;width:10px;height:10px;margin-right:9px;border-radius:50%;background:#d3202f;animation:nowdot 1.6s ease-in-out infinite}
+@keyframes nowdot{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.hero-live .now::before{animation:none}}

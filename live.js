@@ -1,18 +1,31 @@
 /* Σελίδα Live + κομμάτι live στην αρχική.
-   1. data-until: ό,τι έχει περάσει κρύβεται μόνο του
+   1. Οι καταστάσεις αλλάζουν μόνες τους, και σε σελίδα που είναι ήδη ανοιχτή:
+      πριν · από τις 19:00 «οι πόρτες άνοιξαν» (html.is-on) · μετά τις 06:00
+      data-after = φαίνεται από τότε, data-until = φαίνεται μέχρι τότε
+      Δοκιμή: /live?ora=2027-01-16T19:00 (αλλάζει μόνο ό,τι βλέπεις εσύ)
    2. αντίστροφη μέτρηση
    3. η αφίσα σπάει και ενώνεται (WebGL, χωρίς βιβλιοθήκη) */
 {
-  const now = Date.now();
-  document.querySelectorAll('[data-until]').forEach(el => { if (now > Date.parse(el.dataset.until)) el.hidden = true; });
-  document.querySelectorAll('[data-after]').forEach(el => { if (now > Date.parse(el.dataset.after)) el.hidden = false; });
+  const DOORS = Date.parse('2027-01-16T19:00:00+02:00'), END = Date.parse('2027-01-17T06:00:00+02:00');
+  const ora = new URLSearchParams(location.search).get('ora');
+  const skew = ora && Date.parse(ora + ':00+02:00') - Date.now() || 0;
 
   // Μέρες με ημερολόγιο Ελλάδας, όχι ώρες
   const day = d => Date.parse(new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/Athens' }));
-  document.querySelectorAll('[data-count]').forEach(el => {
-    const n = Math.round((day(el.dataset.count) - day(now)) / 864e5);
-    el.textContent = n > 1 ? `Σε ${n} μέρες` : n === 1 ? 'Αύριο' : n === 0 ? 'Απόψε' : '';
-  });
+  const state = () => {
+    const now = Date.now() + skew;
+    document.documentElement.classList.toggle('is-on', now >= DOORS && now < END);
+    document.querySelectorAll('[data-until],[data-after]').forEach(el => {
+      el.hidden = now >= Date.parse(el.dataset.until) || now < Date.parse(el.dataset.after);
+    });
+    document.querySelectorAll('[data-count]').forEach(el => {
+      const n = Math.round((day(el.dataset.count) - day(now)) / 864e5);
+      el.textContent = n > 1 ? `Σε ${n} μέρες` : n === 1 ? 'Αύριο' : n === 0 ? 'Απόψε' : '';
+    });
+  };
+  state();
+  setInterval(state, 15e3);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) state(); });
 
   // Μενού κινητού (στην αρχική το κάνει το script.js)
   const burger = document.getElementById('navBurger'), links = document.getElementById('navLinks');
@@ -122,15 +135,17 @@
     [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]].forEach(a => gl.texParameteri(gl.TEXTURE_2D, ...a));
     gl.enable(gl.DEPTH_TEST); gl.frontFace(gl.CW); // ο άξονας y είναι ανάποδα
 
-    let box, W, H; const dpr = Math.min(devicePixelRatio || 1, 2);
+    let box, W, H, tall = 1, last = ''; const dpr = Math.min(devicePixelRatio || 1, 2);
     const measure = () => {
       const c = cv.getBoundingClientRect(), r = img.getBoundingClientRect();
-      W = c.width; H = c.height; box = [r.left - c.left, r.top - c.top, r.width, r.height];
+      const b = [r.left - c.left, r.top - c.top, r.width, r.height];
+      if (c.width === W && c.height === H && b.join() === box.join()) return;   // η μπάρα του κινητού στέλνει resize χωρίς να αλλάζει τίποτα
+      W = c.width; H = c.height; box = b; tall = cv.parentElement.offsetHeight; last = '';
       cv.width = W * dpr; cv.height = H * dpr; gl.viewport(0, 0, cv.width, cv.height);
     };
     measure(); addEventListener('resize', measure); document.fonts?.ready.then(measure);
 
-    const ptr = [.5, .4]; let want = 0, push = 0, tapAt = -9, t0 = performance.now(), seen = true, last = '';
+    const ptr = [.5, .4]; let want = 0, push = 0, tapAt = -9, t0 = performance.now(), seen = true;
     const where = e => { const r = img.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
     const hero = cv.parentElement;
     hero.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const q = where(e); want = q[0] > -.1 && q[0] < 1.1 && q[1] > -.1 && q[1] < 1.1 ? 1 : 0; if (want) { ptr[0] += (q[0] - ptr[0]) * .5; ptr[1] += (q[1] - ptr[1]) * .5; } });
@@ -141,7 +156,7 @@
     function draw(ms) {
       if (!seen) return;
       const t = (ms - t0) / 1000, intro = Math.min(1, Math.max(0, (t - .1) / 1.5)), k = (ms - tapAt) / 1000;
-      const scroll = Math.min(1, Math.max(0, (scrollY - 40) / (hero.offsetHeight * .8)));
+      const scroll = Math.min(1, Math.max(0, (scrollY - 40) / (tall * .8)));
       push += (want * .5 - push) * .09; if (push < .002) push = 0;
       const tap = k < 0 || k > 2.6 ? 0 : k < .16 ? k / .16 : Math.pow(1 - Math.min(1, Math.max(0, (k - .75) / 1.5)), 3);
       const key = [intro, scroll, push, tap, W, box].join();

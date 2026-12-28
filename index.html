@@ -14,6 +14,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <title>Flowless Music — Ανεξάρτητο Label</title>
+<script>/* iPhone: όταν μαζεύεται η μπάρα του browser αλλάζει το ύψος της οθόνης και η σελίδα πηδούσε. Στα κινητά το κρατάμε σταθερό, αλλάζει μόνο αν γυρίσει η οθόνη. */if(matchMedia('(pointer:coarse)').matches){let w=0;const f=()=>{if(innerWidth!==w&&innerHeight<=Math.max(screen.width,screen.height)){w=innerWidth;document.documentElement.style.setProperty('--svh',innerHeight/100+'px')}};f();for(const e of ['resize','DOMContentLoaded','load'])addEventListener(e,f)}</script>
 <meta name="description" content="Flowless Music — ανεξάρτητο μουσικό label. Boom bap, trap, drill, dancehall, beats. Roster, κυκλοφορίες και καθημερινά μουσικά νέα.">
 <meta name="keywords" content="Flowless Music, ελληνικό rap, hip hop, trap, drill, boom bap, beats, label, Λάρισα, μουσικά νέα">
 <link rel="canonical" href="https://flowlessmusic.gr/">
@@ -27,8 +28,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/fonts/fonts.css">
 
-<link rel="stylesheet" href="styles.css?v=2">
-<link rel="stylesheet" href="/live.css?v=1">
+<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="/live.css?v=2">
 <link rel="alternate" type="application/rss+xml" title="Flowless Music — Νέα" href="https://flowlessmusic.gr/feed.xml">
 <script type="application/ld+json">
 {
@@ -81,7 +82,7 @@
       <span class="wm-line wm-line-2">MUSIC</span>
     </h1>
     <p class="hero-tagline" data-i18n="hero_tagline">Label · Στούντιο · Beats</p>
-    <a class="hero-live" href="/live" data-until="2027-01-17T06:00:00+02:00" data-track="hero-live">Live στη Λάρισα, 16 Γενάρη</a>
+    <a class="hero-live" href="/live" data-until="2027-01-17T06:00:00+02:00" data-track="hero-live"><span data-until="2027-01-16T19:00:00+02:00">Live στη Λάρισα, 16 Γενάρη</span><span class="now" data-after="2027-01-16T19:00:00+02:00" data-until="2027-01-17T06:00:00+02:00" hidden>Τώρα live στη Λάρισα</span></a>
   </div>
   <canvas class="hero-dots" id="heroDots" aria-hidden="true"></canvas>
   <div class="hero-grain" aria-hidden="true"></div>
@@ -99,7 +100,7 @@
       <img class="b" src="/assets/live/mc.webp" alt="" width="768" height="386">
     </div>
     <div class="nl-info"><div class="lw">
-      <div><h2 id="nl">Σάββατο 16 Γενάρη, Λάρισα</h2><p><b data-count="2027-01-16T19:00:00+02:00"></b> στο Skyland. Οχτώ live acts, είσοδος 7€.</p></div>
+      <div><h2 id="nl"><span data-until="2027-01-16T19:00:00+02:00">Σάββατο 16 Γενάρη, Λάρισα</span><span data-after="2027-01-16T19:00:00+02:00" data-until="2027-01-17T06:00:00+02:00" hidden>Οι πόρτες άνοιξαν</span></h2><p data-after="2027-01-16T19:00:00+02:00" data-until="2027-01-17T06:00:00+02:00" hidden><b>Τώρα στη Λάρισα.</b> Skyland, Φαρσάλων 24, είσοδος 7€.</p><p data-until="2027-01-16T19:00:00+02:00"><b data-count="2027-01-16T19:00:00+02:00"></b> στο Skyland. Οχτώ live acts, είσοδος 7€.</p></div>
       <a class="lbtn" href="/live" data-track="home-live">Δες ποιοι παίζουν</a>
     </div></div>
   </div>
@@ -229,9 +230,9 @@
   <p>FLOWLESS MUSIC © <span id="year"></span> · flowlessmusic.gr · Powered by <a href="https://flowsites.gr" target="_blank" rel="noopener">flowsites</a></p>
 </footer>
 
-<script src="/live.js?v=1"></script>
+<script src="/live.js?v=2"></script>
 <script src="latest-release.js"></script>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 <script defer src="/sig.js"></script>
 </body>
 </html>

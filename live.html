@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <title>Live: FLOWSTATE στη Λάρισα, 16 Ιανουαρίου 2027 | Flowless Music</title>
+<script>/* iPhone: όταν μαζεύεται η μπάρα του browser αλλάζει το ύψος της οθόνης και η σελίδα πηδούσε. Στα κινητά το κρατάμε σταθερό, αλλάζει μόνο αν γυρίσει η οθόνη. */if(matchMedia('(pointer:coarse)').matches){let w=0;const f=()=>{if(innerWidth!==w&&innerHeight<=Math.max(screen.width,screen.height)){w=innerWidth;document.documentElement.style.setProperty('--svh',innerHeight/100+'px')}};f();for(const e of ['resize','DOMContentLoaded','load'])addEventListener(e,f)}</script>
 <meta name="description" content="FLOWSTATE στο Skyland, στη Λάρισα, Σάββατο 16 Ιανουαρίου 2027. Οχτώ live acts, είσοδος 7€, πόρτες 19:00. Όλα τα live της Flowless Music.">
 <link rel="canonical" href="https://flowlessmusic.gr/live">
 <meta property="og:site_name" content="Flowless Music">
@@ -18,8 +19,8 @@
 <meta name="theme-color" content="#050605">
 <link rel="preload" as="image" href="/assets/live/flowstate-poster.webp">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/styles.css?v=2">
-<link rel="stylesheet" href="/live.css?v=1">
+<link rel="stylesheet" href="/styles.css?v=3">
+<link rel="stylesheet" href="/live.css?v=2">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0c'/><text x='50' y='72' font-size='64' font-family='Arial Black' font-weight='900' fill='%23e02b38' text-anchor='middle'>F</text></svg>">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicEvent", "name": "FLOWSTATE", "description": "Οχτώ live acts σε μία βραδιά στο Skyland, στη Λάρισα. Παρουσιάζει η Flowless Music.", "startDate": "2027-01-16T19:00:00+02:00", "doorTime": "2027-01-16T19:00:00+02:00", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "image": ["https://flowlessmusic.gr/assets/live/flowstate-poster.jpg"], "url": "https://flowlessmusic.gr/live", "location": {"@type": "MusicVenue", "name": "Skyland Live Music Venue", "address": {"@type": "PostalAddress", "streetAddress": "Φαρσάλων 24", "addressLocality": "Λάρισα", "addressCountry": "GR"}}, "organizer": {"@id": "https://flowlessmusic.gr/#organization", "@type": "MusicGroup", "name": "Flowless Music", "url": "https://flowlessmusic.gr/"}, "performer": [{"@type": "MusicGroup", "name": "Big Sokin"}, {"@type": "MusicGroup", "name": "K Garden"}, {"@type": "MusicGroup", "name": "Greedy"}, {"@type": "MusicGroup", "name": "Inferno"}, {"@type": "MusicGroup", "name": "DVC"}, {"@type": "MusicGroup", "name": "Big G"}, {"@type": "MusicGroup", "name": "DieM"}, {"@type": "MusicGroup", "name": "E Void"}, {"@type": "MusicGroup", "name": "Black Vybez"}, {"@type": "MusicGroup", "name": "Groove Senpai"}, {"@type": "MusicGroup", "name": "Span"}], "offers": {"@type": "Offer", "price": "7", "priceCurrency": "EUR", "url": "https://flowlessmusic.gr/live"}}</script>
@@ -50,15 +51,19 @@
   <canvas id="stage" aria-hidden="true"></canvas>
   <div class="lw lhero-in">
     <div class="ltext">
-      <h1><small>FLOWSTATE</small> Σάββατο 16 Γενάρη, Λάρισα</h1>
-      <p class="lfacts"><b data-count="2027-01-16T19:00:00+02:00"></b><br>Skyland, πόρτες 19:00, είσοδος 7€</p>
+      <h1 data-until="2027-01-16T19:00:00+02:00"><small>FLOWSTATE</small> Σάββατο 16 Γενάρη, Λάρισα</h1>
+      <h1 data-after="2027-01-16T19:00:00+02:00" data-until="2027-01-17T06:00:00+02:00" hidden><small>FLOWSTATE</small> Οι πόρτες άνοιξαν</h1>
+      <p class="lfacts" data-until="2027-01-16T19:00:00+02:00"><b data-count="2027-01-16T19:00:00+02:00"></b><br>Skyland, πόρτες 19:00, είσοδος 7€</p>
+      <p class="lfacts" data-after="2027-01-16T19:00:00+02:00" data-until="2027-01-17T06:00:00+02:00" hidden><b>Τώρα στη Λάρισα</b><br>Skyland, Φαρσάλων 24, είσοδος 7€</p>
       <div class="lbtns">
+        <a class="lbtn" data-after="2027-01-16T19:00:00+02:00" data-until="2027-01-17T06:00:00+02:00" hidden href="https://www.google.com/maps/search/?api=1&amp;query=Skyland+Live+Music+Venue+%CE%A6%CE%B1%CF%81%CF%83%CE%AC%CE%BB%CF%89%CE%BD+24+%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1" target="_blank" rel="noopener" data-track="live-now-map">Έλα τώρα</a>
         <button class="lbtn" id="share" type="button" data-track="live-share">Στείλ' το στην παρέα</button>
-        <a class="lbtn line" href="/assets/live/flowstate.ics" data-track="live-calendar">Βάλ' το στο ημερολόγιο</a>
+        <a class="lbtn line" data-until="2027-01-16T19:00:00+02:00" href="/assets/live/flowstate.ics" data-track="live-calendar">Βάλ' το στο ημερολόγιο</a>
       </div>
     </div>
     <div class="lposter">
-      <div class="lbehind" aria-hidden="true">16.01<span>ΤΑ ΛΕΜΕ ΕΚΕΙ</span></div>
+      <div class="lbehind" aria-hidden="true" data-until="2027-01-16T19:00:00+02:00">16.01<span>ΤΑ ΛΕΜΕ ΕΚΕΙ</span></div>
+      <div class="lbehind" aria-hidden="true" data-after="2027-01-16T19:00:00+02:00" data-until="2027-01-17T06:00:00+02:00" hidden>ΤΩΡΑ<span>ΣΕ ΠΕΡΙΜΕΝΟΥΜΕ</span></div>
       <img id="poster" src="/assets/live/flowstate-poster.webp" width="1080" height="1350" alt="Αφίσα FLOWSTATE. Σάββατο 16 Ιανουαρίου 2027, Skyland Live Music Venue, Λάρισα. Είσοδος 7€, πόρτες 19:00. Live acts: Big Sokin × K Garden, Greedy, Inferno, DVC, Big G, DieM, E Void, Black Vybez. On the decks: Span. Opening act: Groove Senpai.">
     </div>
   </div>
@@ -123,7 +128,7 @@
   <p>FLOWLESS MUSIC © 2026 · flowlessmusic.gr · Powered by <a href="https://flowsites.gr" target="_blank" rel="noopener">flowsites</a></p>
 </footer>
 
-<script src="/live.js?v=1"></script>
+<script src="/live.js?v=2"></script>
 <script defer src="/sig.js"></script>
 </body>
 </html>
