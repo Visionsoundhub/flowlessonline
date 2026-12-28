@@ -24,7 +24,10 @@
 /* ---- Αφίσα ---- */
 .lhero{position:relative;min-height:100svh;padding:88px 0 40px;display:flex;align-items:center}
 .lhero-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center}
-#stage{position:absolute;left:0;top:0;width:100%;height:150svh;z-index:3;pointer-events:none;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+/* Τα κομμάτια μένουν μέσα στο πρώτο μέρος: χώνονται κάτω από το πράσινο και πίσω από τα γράμματα */
+#stage{position:absolute;left:0;top:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.ltext{position:relative;z-index:4}
+.ltext .lbtn.line:not(:hover){background:#050605}
 .lposter{position:relative;height:min(82svh,820px);aspect-ratio:4/5;display:grid;place-items:center}
 .lposter img{position:relative;width:100%;height:100%;object-fit:cover;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .lposter img.gl{opacity:0}
@@ -37,16 +40,16 @@
 .lfacts b{color:var(--lime);font-weight:600}
 
 /* ---- Ονόματα: όλα στο ίδιο μέγεθος, όπως στην αφίσα ---- */
-.lacts{position:relative;background:var(--lime);color:var(--coal);padding:clamp(56px,8vw,110px) 0 0;scroll-margin-top:60px}
+.lacts{position:relative;z-index:4;background:var(--lime);color:var(--coal);padding:clamp(56px,8vw,110px) 0 0;scroll-margin-top:60px}
 .lacts h2,.lplace h2,.lpast h2{font:400 clamp(2.1rem,4.6vw,4rem)/.95 var(--poster)}
 .lacts ol{list-style:none;margin-top:clamp(20px,3vw,40px)}
 .act{position:relative;overflow:hidden;border-top:3px solid var(--coal)}
-.act a,.act>span{display:block;padding:.13em 16px .17em max(16px,calc((100% - 1240px)/2));font:400 clamp(3.45rem,9.4vw,9rem)/.86 var(--poster);white-space:nowrap;color:inherit}
+.act a,.act>span{display:block;padding:.13em 16px .17em max(16px,calc((100% - 1240px)/2));font:400 clamp(3.45rem,8.6vw,7.8rem)/.86 var(--poster);white-space:nowrap;color:inherit}
 .act i{font-style:normal}
 .act .run{
   position:absolute;inset:0;display:flex;align-items:center;background:var(--coal);color:var(--lime);
-  font:400 clamp(3.45rem,9.4vw,9rem)/.86 var(--poster);white-space:nowrap;pointer-events:none;
-  clip-path:inset(50% 0);transition:clip-path .38s var(--out);
+  font:400 clamp(3.45rem,8.6vw,7.8rem)/.86 var(--poster);white-space:nowrap;pointer-events:none;
+  clip-path:inset(51% 0);transition:clip-path .38s var(--out);
 }
 .act .run div{flex:none;display:flex;animation:lrun 14s linear infinite;animation-play-state:paused}
 .act .run b{font-weight:400;padding:0 .16em}.act .run b:nth-child(even){color:var(--cream)}
@@ -89,6 +92,7 @@
   .lposter{order:-1;width:100%;height:auto;max-height:62svh;margin-inline:auto;width:min(100%,calc(62svh*.8))}
   .lhero h1{font-size:clamp(2.5rem,12.4vw,5rem)}
   .lhero h1 small{display:none}
+  .ltext::before{content:"";position:absolute;inset:-18px calc(50% - 50vw) -30px;z-index:-1;background:linear-gradient(transparent,#050605 26px)}
   .lfacts{margin:12px 0 18px}
   .lbtns .lbtn{flex:1 1 auto;padding:0 18px}
   .act a,.act>span,.act .run{font-size:clamp(3.2rem,16.4vw,8rem)}
