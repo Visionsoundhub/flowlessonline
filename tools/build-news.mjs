@@ -174,6 +174,7 @@ function articlePage(p, prev, next, ed) {
   <a href="/#top" class="nav-logo">FLOWLESS<span class="nav-logo-dot">.</span></a>
   <div class="nav-links" id="navLinks">
     <a href="/#top">Αρχική</a>
+    <a href="/live">Live</a>
     <a href="/#release">Release</a>
     <a href="/#roster">Roster</a>
     <a href="/#playlist">Playlist</a>
@@ -263,6 +264,7 @@ async function main() {
   // sitemap.xml
   const staticUrls = [
     { loc: SITE + '/', freq: 'weekly', pri: '1.0' },
+    { loc: SITE + '/live', freq: 'weekly', pri: '0.9' },
     { loc: SITE + '/news', freq: 'daily', pri: '0.9' },
     { loc: SITE + '/merch', freq: 'monthly', pri: '0.6' }
   ];

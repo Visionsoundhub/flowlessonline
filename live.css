@@ -1,0 +1,135 @@
+/* ============ LIVE ============
+   Τα χρώματα και τα γράμματα της πράσινης αφίσας FLOWSTATE.
+   Η σελίδα /live και το κομμάτι «Επόμενο live» στην αρχική. */
+@font-face{font-family:'Flowstate';src:url(/fonts/flowstate.woff) format('woff');font-display:swap}
+.live-page,.nextlive{--lime:#a8e61e;--cream:#f0e5ce;--coal:#050605;--poster:'Flowstate','Arial Narrow',sans-serif;--out:cubic-bezier(.16,1,.3,1)}
+.live-page{background:var(--coal);color:var(--cream)}
+.live-page [hidden],.nextlive[hidden]{display:none!important}
+.live-page ::selection{background:var(--lime);color:var(--coal)}
+.live-page .nav-links a[aria-current]{color:var(--lime)}
+.lw{width:min(1240px,100% - 32px);margin-inline:auto}
+
+.lbtn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;
+  font:600 1rem/1 var(--body);border:0;border-radius:3px;cursor:pointer;
+  background:var(--lime);color:var(--coal);transition:transform .16s var(--out),background-color .16s;
+}
+.lbtn:active{transform:scale(.97)}
+.lbtn.dark{background:var(--coal);color:var(--cream)}
+.lbtn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.lbtns{display:flex;flex-wrap:wrap;gap:10px}
+.live-page :focus-visible,.nextlive :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media(hover:hover) and (pointer:fine){.lbtn:hover{background:var(--cream)}.lbtn.dark:hover{background:#23261d}.lbtn.line:hover{background:rgba(240,229,206,.12)}}
+
+/* ---- Αφίσα ---- */
+.lhero{position:relative;min-height:100svh;padding:88px 0 40px;display:flex;align-items:center}
+.lhero-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center}
+#stage{position:absolute;left:0;top:0;width:100%;height:150svh;z-index:3;pointer-events:none;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.lposter{position:relative;height:min(82svh,820px);aspect-ratio:4/5;display:grid;place-items:center}
+.lposter img{position:relative;width:100%;height:100%;object-fit:cover;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.lposter img.gl{opacity:0}
+/* κρύβεται πίσω από την αφίσα και φαίνεται όταν σπάσει */
+.lbehind{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:400 clamp(4.4rem,13vw,10rem)/.8 var(--poster);color:var(--lime)}
+.lbehind span{display:block;font-size:.36em;color:var(--cream);margin-top:.35em}
+.lhero h1{font:400 clamp(3.5rem,8.6vw,8.2rem)/.94 var(--poster);letter-spacing:-.01em;text-wrap:balance}
+.lhero h1 small{display:block;font-size:.3em;line-height:1;color:var(--lime);margin-bottom:.55em}
+.lfacts{margin:clamp(20px,3vw,34px) 0;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.5;color:var(--cream)}
+.lfacts b{color:var(--lime);font-weight:600}
+
+/* ---- Ονόματα: όλα στο ίδιο μέγεθος, όπως στην αφίσα ---- */
+.lacts{position:relative;background:var(--lime);color:var(--coal);padding:clamp(56px,8vw,110px) 0 0;scroll-margin-top:60px}
+.lacts h2,.lplace h2,.lpast h2{font:400 clamp(2.1rem,4.6vw,4rem)/.95 var(--poster)}
+.lacts ol{list-style:none;margin-top:clamp(20px,3vw,40px)}
+.act{position:relative;overflow:hidden;border-top:3px solid var(--coal)}
+.act a,.act>span{display:block;padding:.13em 16px .17em max(16px,calc((100% - 1240px)/2));font:400 clamp(3.45rem,9.4vw,9rem)/.86 var(--poster);white-space:nowrap;color:inherit}
+.act i{font-style:normal}
+.act .run{
+  position:absolute;inset:0;display:flex;align-items:center;background:var(--coal);color:var(--lime);
+  font:400 clamp(3.45rem,9.4vw,9rem)/.86 var(--poster);white-space:nowrap;pointer-events:none;
+  clip-path:inset(50% 0);transition:clip-path .38s var(--out);
+}
+.act .run div{flex:none;display:flex;animation:lrun 14s linear infinite;animation-play-state:paused}
+.act .run b{font-weight:400;padding:0 .16em}.act .run b:nth-child(even){color:var(--cream)}
+.act.on .run,.act:focus-within .run{clip-path:inset(0)}
+.act.on .run div,.act:focus-within .run div{animation-play-state:running}
+@media(hover:hover){.act:hover .run{clip-path:inset(0)}.act:hover .run div{animation-play-state:running}}
+@keyframes lrun{to{transform:translateX(-50%)}}
+.lside{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--coal)}
+.lside p{padding:22px 16px 30px max(16px,calc((100vw - 1240px)/2));font-size:1.05rem;font-weight:600}
+.lside p+p{padding-left:clamp(16px,3vw,40px);border-left:3px solid var(--coal)}
+.lside b{display:block;font:400 clamp(2rem,5.4vw,4.8rem)/.95 var(--poster);margin-top:4px}
+
+/* ---- Το μέρος ---- */
+.lplace{background:var(--cream);color:var(--coal);padding:clamp(64px,9vw,130px) 0}
+.lplace .lw{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.lplace .sky{width:min(100%,460px)}
+.lplace dl{margin:26px 0 30px;font-size:1.15rem}
+.lplace dl div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:2px solid rgba(5,6,5,.16)}
+.lplace dd{font-weight:600;text-align:right}
+
+/* ---- Προηγούμενα ---- */
+.lpast{padding:clamp(64px,9vw,130px) 0}
+.lpast ul{list-style:none;margin-top:clamp(24px,4vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.lpast li>a,.lpast li>div{display:block}
+.lpast .ph{overflow:hidden;aspect-ratio:4/3;background:#14150f}
+.lpast .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 16%;transition:transform .6s var(--out)}
+@media(hover:hover){.lpast a:hover .ph img{transform:scale(1.03)}}
+.lpast h3{font:400 clamp(1.7rem,3vw,2.6rem)/1 var(--poster);margin:18px 0 6px}
+.lpast p{color:#c3baa4;max-width:52ch}
+.lpast .go{display:inline-block;margin-top:10px;color:var(--lime);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.lbook{background:var(--lime);color:var(--coal);padding:clamp(48px,6vw,84px) 0}
+.lbook .lw{display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between}
+.lbook h2{font:400 clamp(2.1rem,4.6vw,4rem)/.95 var(--poster)}
+.lbook a.mail{font-weight:600;font-size:clamp(1.05rem,2vw,1.4rem);text-decoration:underline;text-underline-offset:5px;overflow-wrap:anywhere;padding:10px 0}
+.live-page .footer{border:0}
+
+@media(max-width:860px){
+  .lhero{padding:76px 0 30px;align-items:flex-start}
+  .lhero-in{grid-template-columns:minmax(0,1fr);gap:18px}
+  .lposter{order:-1;width:100%;height:auto;max-height:62svh;margin-inline:auto;width:min(100%,calc(62svh*.8))}
+  .lhero h1{font-size:clamp(2.5rem,12.4vw,5rem)}
+  .lhero h1 small{display:none}
+  .lfacts{margin:12px 0 18px}
+  .lbtns .lbtn{flex:1 1 auto;padding:0 18px}
+  .act a,.act>span,.act .run{font-size:clamp(3.2rem,16.4vw,8rem)}
+  .act.wide>span{white-space:normal}
+  .lside{grid-template-columns:1fr}.lside p{padding-bottom:20px}.lside p+p{border-left:0;border-top:3px solid var(--coal);padding-left:16px}
+  .lplace .lw,.lpast ul{grid-template-columns:minmax(0,1fr)}
+  .lplace .sky{width:220px}
+}
+
+/* ---- Αρχική: επόμενο live ---- */
+.nextlive{position:relative;background:var(--coal);color:var(--cream);overflow:hidden;isolation:isolate}
+.nl-art{position:relative;width:min(100%,1500px);margin:0 auto;padding-top:clamp(56px,7vw,100px)}
+.nl-title{position:relative;z-index:1;display:block;width:calc(100% - 32px);margin:0 auto;fill:var(--lime)}
+/* πίσω το σκισμένο χαρτί, στη μέση ο τίτλος, μπροστά η κουκούλα */
+/* Η επικάλυψη μετριέται με το πλάτος του ράπερ: η κομμένη κουκούλα (mc.webp) φτάνει ως το 19% του,
+   άρα ο τίτλος δεν κατεβαίνει ποτέ πιο κάτω και τα W, S μένουν πίσω από το κεφάλι */
+.nl-stack{--w:min(74vw,640px);position:relative;width:var(--w);margin:calc(var(--w)*-.15) auto 0;aspect-ratio:1200/1246}
+.nl-stack img{position:absolute;display:block;height:auto}
+.nl-stack .a{left:0;top:0;width:100%;z-index:0}
+.nl-stack .b{left:31.55%;top:4.15%;width:30.67%;z-index:2}
+.nl-info{z-index:3;position:absolute;left:0;right:0;bottom:0;padding:120px 0 clamp(28px,4vw,56px);background:linear-gradient(transparent,var(--coal) 62%)}
+.nl-info .lw{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.nl-info h2{font:400 clamp(2.3rem,5.6vw,5rem)/.96 var(--poster)}
+.nl-info p{margin-top:10px;font-size:clamp(1rem,1.4vw,1.2rem)}
+.nl-info p b{color:var(--lime);font-weight:600}
+/* scroll: ο ράπερ ανεβαίνει και μπαίνει μπροστά στον τίτλο */
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+  .nextlive{view-timeline:--nl block}
+  .nl-stack img{animation:nlm linear both;animation-timeline:--nl;animation-range:entry 0% cover 60%}
+  @keyframes nlm{from{translate:0 70px}to{translate:0 0}}
+}}
+.nav-links a.is-live::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#a8e61e;margin-right:7px;vertical-align:.08em}
+@media(max-width:760px){
+  .nl-stack{--w:100vw}
+  .nl-info{position:relative;margin-top:-34%;padding-top:110px}
+  .nl-info .lw{flex-direction:column;align-items:stretch;gap:18px}
+}
+@media(prefers-reduced-motion:reduce){.act .run div{animation:none}.act .run,.lbtn,.lpast .ph img{transition:none}}
+
+/* Ταμπελάκι στο hero της αρχικής */
+.hero-live{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:26px;padding:0 20px;border-radius:3px;background:#a8e61e;color:#050605;font-weight:600;font-size:1rem;transition:transform .16s cubic-bezier(.16,1,.3,1)}
+.hero-live[hidden]{display:none}
+.hero-live:active{transform:scale(.97)}
+.hero-live:focus-visible{outline:3px solid #f0e5ce;outline-offset:3px}

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Flowless Music//Live//EL
+BEGIN:VEVENT
+UID:flowstate-2027-01-16@flowlessmusic.gr
+DTSTAMP:20261228T120000Z
+DTSTART:20270116T170000Z
+DTEND:20270117T000000Z
+SUMMARY:FLOWSTATE στο Skyland
+LOCATION:Skyland Live Music Venue\, Φαρσάλων 24\, Λάρισα
+DESCRIPTION:Πόρτες 19:00\, είσοδος 7€. https://flowlessmusic.gr/live
+URL:https://flowlessmusic.gr/live
+END:VEVENT
+END:VCALENDAR

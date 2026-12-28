@@ -129,6 +129,7 @@ function page(a, all) {
   <a href="/#top" class="nav-logo">FLOWLESS<span class="nav-logo-dot">.</span></a>
   <div class="nav-links" id="navLinks">
     <a href="/#top">Αρχική</a>
+    <a href="/live">Live</a>
     <a href="/#release">Release</a>
     <a href="/#roster">Roster</a>
     <a href="/#playlist">Playlist</a>
