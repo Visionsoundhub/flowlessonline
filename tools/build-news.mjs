@@ -84,7 +84,7 @@ function shareRow(url, title) {
 
 function articlePage(p, prev, next, ed) {
   const url = `${SITE}/news/${p.slug}`;
-  const img = p.image ? `${SITE}/${p.image}` : `${SITE}/assets/evoid-2a1ps.jpg`;
+  const img = p.image ? `${SITE}/${p.image}` : `${SITE}/assets/og/label.jpg`;
   const desc = p.summary || (p.body || [])[0] || '';
   const body = (p.body || []).map(t => {
     const highlight = t.startsWith('@@HIGHLIGHT@@');
@@ -124,7 +124,7 @@ function articlePage(p, prev, next, ed) {
     } : { '@type': 'Organization', name: 'Flowless Music', url: SITE },
     publisher: {
       '@type': 'Organization', name: 'Flowless Music', url: SITE,
-      logo: { '@type': 'ImageObject', url: `${SITE}/assets/evoid-2a1ps.jpg` }
+      logo: { '@type': 'ImageObject', url: `${SITE}/assets/og/label.jpg` }
     }
   };
   const crumbs = {

@@ -113,7 +113,7 @@ function page(a, all) {
 <meta property="og:title" content="${esc(a.displayName || a.name)} — Flowless Music">
 <meta property="og:description" content="${esc(bio).slice(0, 200)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/assets/evoid-2a1ps.jpg">
+<meta property="og:image" content="${SITE}/assets/og/label.jpg">
 <meta property="og:locale" content="el_GR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/fonts/fonts.css">
