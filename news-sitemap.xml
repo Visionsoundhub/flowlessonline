@@ -1,43 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-27-san-simera-o-bob-dylan-vgazei-to-john-wesley-harding-kai-gyr</loc>
+    <loc>https://flowlessmusic.gr/news/2027-01-02-alkyone-i-edessaia-tragoydopoios-poy-diekdikei-to-eyropaiko-</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Σαν σήμερα: ο Bob Dylan βγάζει το John Wesley Harding και γυρίζει την πλάτη στην ψυχεδέλεια</news:title>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Alkyone: η Εδεσσαία τραγουδοποιός που διεκδικεί το ευρωπαϊκό βραβείο για τα νέα ονόματα</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-27-kyklofories-toy-sk-verydala-apo-ricta-kai-shelby-nea-apo-spe</loc>
+    <loc>https://flowlessmusic.gr/news/2027-01-02-madra-salach-apo-tis-pub-toy-doyvlinoy-sti-lista-toy-bbc-gia</loc>
     <news:news>
       <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Κυκλοφορίες του ΣΚ: VERYDALA από RICTA και SHELBY, νέα από Σπείρα, Aeon και Gosei</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-27-kyklofories-toy-sk-gazo-kai-freeze-corleone-enonontai-sto-co</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Κυκλοφορίες του ΣΚ: Gazo και Freeze Corleone ενώνονται στο CODE NOIR ανήμερα των Χριστουγέννων</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-26-skotadistes-to-athinaiko-underground-schima-fernei-ton-timbo</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Σκοταδιστές: το αθηναϊκό underground σχήμα φέρνει τον Timbo King στην «4η Διάσταση»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://flowlessmusic.gr/news/2026-12-26-mulaa-joans-i-20chroni-apo-to-bath-poy-mpike-stin-triada-toy</loc>
-    <news:news>
-      <news:publication><news:name>Flowless Music</news:name><news:language>el</news:language></news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Mulaa Joans: η 20χρονη από το Bath που μπήκε στην τριάδα του BRITs Critics' Choice</news:title>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Madra Salach: από τις pub του Δουβλίνου στη λίστα του BBC για το 2027</news:title>
     </news:news>
   </url>
 </urlset>
